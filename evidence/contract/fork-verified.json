@@ -1,0 +1,32 @@
+{
+  "mode": "Anvil fork with archived native multiplier plus matching native Base RPC simulation",
+  "sourceBlock": 68209087,
+  "sourceHash": "0x5b534541eb2c5924e3b9624823cf6e5bdceedf718fc240885ccb7b38e8e5e569",
+  "mainnetTransactions": 0,
+  "trades": 0,
+  "exitCode": 0,
+  "decisions": [
+    {
+      "transactionHash": "0x9b43b23e37eac21cbc2d3993819faacb5e7d786e42c6f0163bb0351a70f88fb1",
+      "blockHash": "0x7a50f2ef067f6dfc02a925ca561697ef7495c4a1d8b4d2b6ce1b98b367bf66ef",
+      "verdict": "ALLOW",
+      "reason": "PASS",
+      "requestHash": "0x80c28b14e6ed6b72300d6027fba6dbdfcccd0bc26a2814ce8cad503f6ba10af9",
+      "receiptHash": "0x6616a598dd15c5b0f94f8a997fd3c325375b485c26f1d9fef305f390c38a04b8",
+      "gasUsed": 171054,
+      "bookedUsdE8": "1334317397",
+      "builderCode": "bc_local_w2"
+    },
+    {
+      "transactionHash": "0xa57cbdb5ef45d41470fb9857a65d95dfe6ed60ae103429daff554c3fc1627bf5",
+      "blockHash": "0xa9d2f07951c49178af30e71a0a9719b4dd194c9a991e1927e6f3964e5c6a5c0e",
+      "verdict": "BLOCK",
+      "reason": "NOTIONAL_LIMIT",
+      "requestHash": "0xd87d13c1d04b8e1b042f4f48456ed5a5d8728b19cf9e27e6092ac2361b7fa934",
+      "receiptHash": "0x60fbb2009d7f27a6301ac374600d072135ec69c94b914e167a2f7c18ec6c111c",
+      "gasUsed": 132948,
+      "bookedUsdE8": "0",
+      "builderCode": "bc_local_w2"
+    }
+  ]
+}

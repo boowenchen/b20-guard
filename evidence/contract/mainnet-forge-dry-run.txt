@@ -1,0 +1,30 @@
+Compiling 1 files with Solc 0.8.28
+Solc 0.8.28 finished in 507.81ms
+Compiler run successful!
+Script ran successfully.
+
+== Return ==
+deployed: contract B20AgentGuard 0x7418FEB24325B158e0aE1218f9729360DdcB1306
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 8453
+
+Estimated max fee per gas: 0.011009442 gwei
+Estimated base fee per gas: 0.005004721 gwei
+Estimated max priority fee per gas: 0.001 gwei
+
+Estimated total gas used for script: 3826899
+
+Estimated amount required: 0.000042132022580358 ETH
+
+==========================
+
+SIMULATION COMPLETE. To broadcast these transactions, add --broadcast and wallet configuration(s) to the previous command. See forge script --help for more.
+
+Transactions saved to: contracts/broadcast\DeployMainnetGuard.s.sol\8453\dry-run\run-latest.json
+
+Sensitive values saved to: contracts/cache\DeployMainnetGuard.s.sol\8453\dry-run\run-latest.json
+

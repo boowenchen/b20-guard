@@ -1,0 +1,1 @@
+Official SDK: stdio and Streamable HTTP each listed 7 tools and verified the same pinned preflight. HTTP receipt URL matched.

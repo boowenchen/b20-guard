@@ -1,0 +1,7 @@
+{
+  "name": "sidecoo-b20-guard-console",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "node build.mjs"}
+}

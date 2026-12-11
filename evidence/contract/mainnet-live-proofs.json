@@ -1,0 +1,29 @@
+{
+  "chainId": 8453,
+  "guard": "0xf8e1c6f67F9F6778D34ff6cdA7896a51752a6389",
+  "owner": "0xD784b877c45Df3658d1cFE1007ef938EE4B54B42",
+  "deployTx": "0xe7ec13864357db61dbbfbbfa579a3c102d191de03f1eb97a0d379209cfe38a72",
+  "sourcifyMatch": "exact_match",
+  "liveUrl": "https://b20.sidecoo.com",
+  "decisions": [
+    {
+      "label": "ALLOW-0.1-NVDAc",
+      "qty": "0.1",
+      "costUsd": 13.65334073,
+      "code": 0,
+      "tx": "0x2c8c8f009719ee80032127edc3474b60df9e40b39bb64d3362704ec2e739e7db",
+      "block": 68352790,
+      "sourceBlock": 68352769
+    },
+    {
+      "label": "BLOCK-5.0-NVDAc",
+      "qty": "5.0",
+      "costUsd": 682.66703615,
+      "code": 12,
+      "tx": "0xf28215b47b340db20ca3e2786dc5a94889bd1aa3eb5519e4573406c532b2a531",
+      "block": 68352835,
+      "sourceBlock": 68352814
+    }
+  ],
+  "remainingEth": 0.000810027474404099
+}

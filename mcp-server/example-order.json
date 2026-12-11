@@ -1,0 +1,14 @@
+{
+  "quantity": "1",
+  "quote": "100",
+  "reference": "100",
+  "cap": "1000",
+  "spent": "0",
+  "multiplier": "2",
+  "snapshot": "1",
+  "feedAgeSeconds": 10,
+  "maxAgeSeconds": 60,
+  "maxSpreadBps": 50,
+  "marketOpen": true,
+  "attested": true
+}

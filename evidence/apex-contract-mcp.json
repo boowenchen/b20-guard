@@ -1,0 +1,33 @@
+{
+  "transport": "SDK Streamable HTTP",
+  "tools": 7,
+  "localChainId": 31337,
+  "localDeployGasUsed": 2943769,
+  "localIntentGasUsed": 111210,
+  "localChecks": [
+    "PASS",
+    "RECORDED",
+    "MULTIPLIER_CHANGED",
+    "SNAPSHOT_RESTORED"
+  ],
+  "mcpVerdicts": [
+    "PASS",
+    "SPREAD_EXCEEDED",
+    "DAILY_LIMIT"
+  ],
+  "spreadScenarioMatchesContract": true,
+  "holidayTest": "Early close",
+  "live": {
+    "symbol": "NVDAc",
+    "chainId": 8453,
+    "block": 68226327,
+    "address": "0xb20000000000000000000078ee7ce2fE4908108C",
+    "multiplier": "1000537939576369481",
+    "feed": {
+      "address": "0x04689a41629776563E6822F76f2e57D148d28513",
+      "decimals": 8,
+      "answer": "13193043244",
+      "updatedAt": 1796835593
+    }
+  }
+}

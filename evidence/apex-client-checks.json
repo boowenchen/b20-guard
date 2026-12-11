@@ -1,0 +1,38 @@
+[
+  {
+    "file": "apex-mcp-build.txt",
+    "startedAt": "2026-12-09T17:14:45.573Z",
+    "durationMs": 6134,
+    "exitCode": 0
+  },
+  {
+    "file": "apex-mcp-tests.txt",
+    "startedAt": "2026-12-09T17:14:51.709Z",
+    "durationMs": 6335,
+    "exitCode": 0
+  },
+  {
+    "file": "apex-offline-verification.json",
+    "startedAt": "2026-12-09T17:14:58.045Z",
+    "durationMs": 5364,
+    "exitCode": 0
+  },
+  {
+    "file": "apex-live-verification.json",
+    "startedAt": "2026-12-09T17:15:03.409Z",
+    "durationMs": 2553,
+    "exitCode": 0
+  },
+  {
+    "file": "apex-mcp-transports.txt",
+    "startedAt": "2026-12-09T17:15:05.963Z",
+    "durationMs": 8319,
+    "exitCode": 0
+  },
+  {
+    "file": "apex-contract-mcp.json",
+    "startedAt": "2026-12-09T17:15:14.283Z",
+    "durationMs": 7695,
+    "exitCode": 0
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "mode": "read-only Base eth_simulateV1",
+  "sourceBlock": 68209087,
+  "sourceHash": "0x5b534541eb2c5924e3b9624823cf6e5bdceedf718fc240885ccb7b38e8e5e569",
+  "nativeAssetCode": "0xef",
+  "callsSucceeded": 11,
+  "sameEventTopicsAndDataAsLocalMinedTransactions": true,
+  "decisionCallIndexes": [
+    7,
+    8
+  ],
+  "nativeDecisionGas": [
+    171122,
+    133016
+  ],
+  "nonceAfter": 2,
+  "bookedUsdE8": "1334317397",
+  "broadcast": false,
+  "exitCode": 0
+}

@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "chainId": 8453,
+  "rpc": "https://base-rpc.publicnode.com",
+  "block": {
+    "number": 68197562,
+    "hash": "0xa2a84141a2d0a672438c1eed1f0d395db37b69f3c07cbbc66d3d942caf2da997",
+    "timestamp": 1796829888,
+    "timeUtc": "2026-12-09T15:24:48+00:00"
+  },
+  "verifiedAtUtc": "2026-12-09T15:42:54+00:00",
+  "provenance": {
+    "issuer": "https://api.coinbase.com/v1/tokenized-stocks",
+    "issuerTransport": [
+      "HTTPS via Jina Reader"
+    ],
+    "issuerNavTransport": "HTTPS via Jina Reader",
+    "issuerNavFeeds": "https://api.coinbase.com/v1/tokenized-stocks/nav-feeds",
+    "feedDirectory": "https://reference-data-directory.vercel.app/feeds-ethereum-mainnet-base-1.json",
+    "issuerRecordCount": 488,
+    "integration": "https://docs.base.org/build-on-base/integrate-defi/list-tokenized-stocks",
+    "poolFactories": [
+      {
+        "name": "Aero Slipstream",
+        "address": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+        "tickSpacings": [
+          1,
+          10,
+          50,
+          100,
+          150,
+          200,
+          250
+        ],
+        "source": "https://basescan.org/address/0x9cb220581b91b0c83223012fe69688b92ad07a76#code"
+      },
+      {
+        "name": "Aerodrome Slipstream",
+        "address": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+        "tickSpacings": [
+          1,
+          50,
+          100,
+          200,
+          2000,
+          500,
+          10,
+          80,
+          150
+        ],
+        "source": "https://basescan.org/address/0xf8f2eb4940cfe7d13603dddd87f123820fc061ef#code"
+      }
+    ],
+    "poolScope": "USDC pairs for every enabled tick spacing on the two listed factories.",
+    "liquidityUnit": "Concentrated-liquidity L in the active tick; not USD TVL.",
+    "feedUnit": "Total-return reference USD per raw token, already multiplier-adjusted."
+  },
+  "tokens": [
+    {
+      "symbol": "NVDAc",
+      "name": "NVIDIA Corporation",
+      "status": "verified_mainnet",
+      "address": "0xb20000000000000000000078ee7ce2fE4908108C",
+      "decimals": 8,
+      "supplyRaw": "9875797482349",
+      "multiplierWad": "1000537939576369481",
+      "scheduledMultiplierWad": "1000537939576369481",
+      "effectiveAt": 0,
+      "pools": [
+        {
+          "venue": "Aero Slipstream",
+          "address": "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
+          "quoteSymbol": "USDC",
+          "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+          "factory": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+          "tickSpacing": 10,
+          "liquidity": "22259074323859",
+          "source": "https://basescan.org/address/0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec"
+        },
+        {
+          "venue": "Aerodrome Slipstream",
+          "address": "0x853f5f1b92b16714fe6cda67caad0856b83c7ab9",
+          "quoteSymbol": "USDC",
+          "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+          "factory": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+          "tickSpacing": 10,
+          "liquidity": "1554610252",
+          "source": "https://basescan.org/address/0x853f5f1b92b16714fe6cda67caad0856b83c7ab9"
+        },
+        {
+          "venue": "Aero Slipstream",
+          "address": "0x14251c616cc0dbba04436c3fbed901779efecb8f",
+          "quoteSymbol": "USDC",
+          "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+          "factory": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+          "tickSpacing": 1,
+          "liquidity": "0",
+          "source": "https://basescan.org/address/0x14251c616cc0dbba04436c3fbed901779efecb8f"
+        },
+        {
+          "venue": "Aero Slipstream",
+          "address": "0xcf7a059fc3609fbec819132d6abfbc6d142777fb",
+          "quoteSymbol": "USDC",
+          "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+          "factory": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+          "tickSpacing": 50,
+          "liquidity": "0",
+          "source": "https://basescan.org/address/0xcf7a059fc3609fbec819132d6abfbc6d142777fb"
+        },
+        {
+          "venue": "Aerodrome Slipstream",
+          "address": "0x6ad159bb312153ec89ab0d7b13775a2766f0eab7",
+          "quoteSymbol": "USDC",
+          "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+          "factory": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+          "tickSpacing": 1,
+          "liquidity": "0",
+          "source": "https://basescan.org/address/0x6ad159bb312153ec89ab0d7b13775a2766f0eab7"
+        },
+        {
+          "venue": "Aerodrome Slipstream",
+          "address": "0x204b5342c46a7e1be3988e60acb2b7aaca2e40ab",
+          "quoteSymbol": "USDC",
+          "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+          "factory": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+          "tickSpacing": 200,
+          "liquidity": "0",
+          "source": "https://basescan.org/address/0x204b5342c46a7e1be3988e60acb2b7aaca2e40ab"
+        }
+      ],
+      "feed": {
+        "address": "0x04689a41629776563E6822F76f2e57D148d28513",
+        "description": "Coinbase NVDA",
+        "decimals": 8,
+        "answer": "13198596229",
+        "updatedAt": 1796829530,
+        "roundId": "36893488147419105598",
+        "listedInIssuerNavFeeds": true
+      },
+      "sources": [
+        "https://api.coinbase.com/v1/tokenized-stocks",
+        "https://www.base.org/markets/stocks?asset=nvdac",
+        "https://basescan.org/address/0xb20000000000000000000078ee7ce2fe4908108c",
+        "https://reference-data-directory.vercel.app/feeds-ethereum-mainnet-base-1.json"
+      ]
+    },
+    {
+      "symbol": "TSLAc",
+      "name": "Tesla Inc.",
+      "status": "verified_mainnet",
+      "address": "0xb2000000000000000000001e800a7f5189430cD0",
+      "decimals": 8,
+      "supplyRaw": "652866217298",
+      "multiplierWad": "1000000000000000000",
+      "scheduledMultiplierWad": "1000000000000000000",
+      "effectiveAt": 0,
+      "pools": [
+        {
+          "venue": "Aero Slipstream",
+          "address": "0x7a33000372f3f028f074182ccb9d16cbeefbf920",
+          "quoteSymbol": "USDC",
+          "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "token1": "0xb2000000000000000000001e800a7f5189430cd0",
+          "factory": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+          "tickSpacing": 10,
+          "liquidity": "3248711107210",
+          "source": "https://basescan.org/address/0x7a33000372f3f028f074182ccb9d16cbeefbf920"
+        },
+        {
+          "venue": "Aerodrome Slipstream",
+          "address": "0x469337fdcc5e8f38e2e4b670b04f57865d13a7bb",
+          "quoteSymbol": "USDC",
+          "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "token1": "0xb2000000000000000000001e800a7f5189430cd0",
+          "factory": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+          "tickSpacing": 10,
+          "liquidity": "15066721454",
+          "source": "https://basescan.org/address/0x469337fdcc5e8f38e2e4b670b04f57865d13a7bb"
+        }
+      ],
+      "feed": {
+        "address": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
+        "description": "Coinbase TSLA",
+        "decimals": 8,
+        "answer": "35875300000",
+        "updatedAt": 1796829013,
+        "roundId": "36893488147419105170",
+        "listedInIssuerNavFeeds": true
+      },
+      "sources": [
+        "https://api.coinbase.com/v1/tokenized-stocks",
+        "https://www.base.org/markets/stocks?asset=tslac",
+        "https://basescan.org/address/0xb2000000000000000000001e800a7f5189430cd0",
+        "https://reference-data-directory.vercel.app/feeds-ethereum-mainnet-base-1.json"
+      ]
+    },
+    {
+      "symbol": "AMDc",
+      "name": "Advanced Micro Devices, Inc.",
+      "status": "verified_mainnet",
+      "address": "0xB2000000000000000000000d8Ce462E99ee7A47B",
+      "decimals": 8,
+      "supplyRaw": "132433995770",
+      "multiplierWad": "1000000000000000000",
+      "scheduledMultiplierWad": "1000000000000000000",
+      "effectiveAt": 0,
+      "pools": [
+        {
+          "venue": "Aero Slipstream",
+          "address": "0x138cb591c4a7d854d796e1906af8228d84cb7642",
+          "quoteSymbol": "USDC",
+          "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "token1": "0xb2000000000000000000000d8ce462e99ee7a47b",
+          "factory": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+          "tickSpacing": 10,
+          "liquidity": "2690609497262",
+          "source": "https://basescan.org/address/0x138cb591c4a7d854d796e1906af8228d84cb7642"
+        },
+        {
+          "venue": "Aerodrome Slipstream",
+          "address": "0x821b8671e0f3512f412cc3c380f957320f184d13",
+          "quoteSymbol": "USDC",
+          "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "token1": "0xb2000000000000000000000d8ce462e99ee7a47b",
+          "factory": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+          "tickSpacing": 1,
+          "liquidity": "3964000",
+          "source": "https://basescan.org/address/0x821b8671e0f3512f412cc3c380f957320f184d13"
+        },
+        {
+          "venue": "Aerodrome Slipstream",
+          "address": "0x0f9392c6c3fde1066f2e1c32b5536fb63897b64d",
+          "quoteSymbol": "USDC",
+          "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "token1": "0xb2000000000000000000000d8ce462e99ee7a47b",
+          "factory": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+          "tickSpacing": 10,
+          "liquidity": "155301",
+          "source": "https://basescan.org/address/0x0f9392c6c3fde1066f2e1c32b5536fb63897b64d"
+        }
+      ],
+      "feed": {
+        "address": "0xCF5fc199F6Fd382c06268Eb68205C134E533baF1",
+        "description": "Coinbase AMD / USD",
+        "decimals": 8,
+        "answer": "43471000000",
+        "updatedAt": 1796829785,
+        "roundId": "18446744073709551873",
+        "listedInIssuerNavFeeds": false
+      },
+      "sources": [
+        "https://api.coinbase.com/v1/tokenized-stocks",
+        "https://www.base.org/markets/stocks?asset=amdc",
+        "https://basescan.org/address/0xb2000000000000000000000d8ce462e99ee7a47b",
+        "https://reference-data-directory.vercel.app/feeds-ethereum-mainnet-base-1.json"
+      ]
+    },
+    {
+      "symbol": "ANTc",
+      "name": "Anthropic, PBC",
+      "status": "verified_mainnet",
+      "address": "0xb20000000000000000000016e38FD364d271Ba28",
+      "decimals": 8,
+      "supplyRaw": "1351706556992",
+      "multiplierWad": "1000000000000000000",
+      "scheduledMultiplierWad": "1000000000000000000",
+      "effectiveAt": 0,
+      "pools": [
+        {
+          "venue": "Aero Slipstream",
+          "address": "0x599c4225fe90214795a0be228d20d7680f8ced15",
+          "quoteSymbol": "USDC",
+          "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "token1": "0xb20000000000000000000016e38fd364d271ba28",
+          "factory": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+          "tickSpacing": 10,
+          "liquidity": "6125010797343",
+          "source": "https://basescan.org/address/0x599c4225fe90214795a0be228d20d7680f8ced15"
+        }
+      ],
+      "feed": {
+        "address": "0xeEDc7412E991a3F2BD693eb2aC7fB0F27d4660dA",
+        "description": "Coinbase ANT / USD",
+        "decimals": 8,
+        "answer": "11936580000",
+        "updatedAt": 1796828982,
+        "roundId": "18446744073709553540",
+        "listedInIssuerNavFeeds": true
+      },
+      "sources": [
+        "https://api.coinbase.com/v1/tokenized-stocks",
+        "https://www.base.org/markets/stocks?asset=antc",
+        "https://basescan.org/address/0xb20000000000000000000016e38fd364d271ba28",
+        "https://reference-data-directory.vercel.app/feeds-ethereum-mainnet-base-1.json"
+      ]
+    }
+  ]
+}

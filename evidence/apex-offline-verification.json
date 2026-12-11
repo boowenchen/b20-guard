@@ -1,0 +1,204 @@
+{
+  "result": "PASS",
+  "trustedSigner": "evidence/apex-public-key.json",
+  "offline": true,
+  "signaturesAndRequestHashes": 12,
+  "completeProviderReplays": 24,
+  "matchedEvent": true,
+  "eventTransaction": "0x7aef5d1292d0f78b1cdc05518301553fc7220e5a0022d98b822dc09ac925ddcd",
+  "tokenLogCount": 4,
+  "cases": [
+    {
+      "name": "NVDAc-0.1",
+      "transcripts": [
+        "rpc/NVDAc-0.1-base.json",
+        "rpc/NVDAc-0.1-drpc.json"
+      ],
+      "signatureValid": true,
+      "requestHashVerified": true,
+      "offlineReplay": true,
+      "networkReplay": false,
+      "receiptHash": "0x6616a598dd15c5b0f94f8a997fd3c325375b485c26f1d9fef305f390c38a04b8",
+      "requestHash": "0x80c28b14e6ed6b72300d6027fba6dbdfcccd0bc26a2814ce8cad503f6ba10af9",
+      "blockNumber": 68209087,
+      "verdict": "ALLOW",
+      "reasonCode": "PASS"
+    },
+    {
+      "name": "NVDAc-5",
+      "transcripts": [
+        "rpc/NVDAc-5-base.json",
+        "rpc/NVDAc-5-drpc.json"
+      ],
+      "signatureValid": true,
+      "requestHashVerified": true,
+      "offlineReplay": true,
+      "networkReplay": false,
+      "receiptHash": "0x60fbb2009d7f27a6301ac374600d072135ec69c94b914e167a2f7c18ec6c111c",
+      "requestHash": "0xd87d13c1d04b8e1b042f4f48456ed5a5d8728b19cf9e27e6092ac2361b7fa934",
+      "blockNumber": 68209087,
+      "verdict": "BLOCK",
+      "reasonCode": "NOTIONAL_LIMIT"
+    },
+    {
+      "name": "TSLAc-0.1",
+      "transcripts": [
+        "rpc/TSLAc-0.1-base.json",
+        "rpc/TSLAc-0.1-drpc.json"
+      ],
+      "signatureValid": true,
+      "requestHashVerified": true,
+      "offlineReplay": true,
+      "networkReplay": false,
+      "receiptHash": "0xbc60c7c3aacd68a9893d072083486d8c412b3517c3321a2daf906fb081e1382c",
+      "requestHash": "0x36211ee135eebe38541061db44432926101cd8040f83bb9528d21648bc2c89f6",
+      "blockNumber": 68209087,
+      "verdict": "ALLOW",
+      "reasonCode": "PASS"
+    },
+    {
+      "name": "TSLAc-5",
+      "transcripts": [
+        "rpc/TSLAc-5-base.json",
+        "rpc/TSLAc-5-drpc.json"
+      ],
+      "signatureValid": true,
+      "requestHashVerified": true,
+      "offlineReplay": true,
+      "networkReplay": false,
+      "receiptHash": "0x16dbb9aca832d57d00d318aea349f600ccaf2f40b3089b230c9745f088c2db1f",
+      "requestHash": "0x00ac3da6a09c56b4583627cdc53dcb123d72d22a0ccf168b3a9e7b36dc88c3e1",
+      "blockNumber": 68209087,
+      "verdict": "BLOCK",
+      "reasonCode": "NOTIONAL_LIMIT"
+    },
+    {
+      "name": "AMDc-0.1",
+      "transcripts": [
+        "rpc/AMDc-0.1-base.json",
+        "rpc/AMDc-0.1-drpc.json"
+      ],
+      "signatureValid": true,
+      "requestHashVerified": true,
+      "offlineReplay": true,
+      "networkReplay": false,
+      "receiptHash": "0x918dac71399546513672882ecd0844cdaf4dc654b10e4e55a34e835e53dec4a6",
+      "requestHash": "0xf914412d10cbd5ab73e42551da9c79ab877240f067f000d509412975ad817e4f",
+      "blockNumber": 68209087,
+      "verdict": "ALLOW",
+      "reasonCode": "PASS"
+    },
+    {
+      "name": "AMDc-5",
+      "transcripts": [
+        "rpc/AMDc-5-base.json",
+        "rpc/AMDc-5-drpc.json"
+      ],
+      "signatureValid": true,
+      "requestHashVerified": true,
+      "offlineReplay": true,
+      "networkReplay": false,
+      "receiptHash": "0x899b63ba3476589a3f401715abfadba1f3e33f2b85263880a5ec9904efa9383d",
+      "requestHash": "0x41b6833997088086110f175c0ef4f94c94e0bbd0e5c88a0f93f1fd9561a3fb6a",
+      "blockNumber": 68209087,
+      "verdict": "BLOCK",
+      "reasonCode": "NOTIONAL_LIMIT"
+    },
+    {
+      "name": "ANTc-0.1",
+      "transcripts": [
+        "rpc/ANTc-0.1-base.json",
+        "rpc/ANTc-0.1-drpc.json"
+      ],
+      "signatureValid": true,
+      "requestHashVerified": true,
+      "offlineReplay": true,
+      "networkReplay": false,
+      "receiptHash": "0x1a14294155ae262a3c47ef0b242df45534e9edc2256f05f90c9f60b4a8c02ac1",
+      "requestHash": "0x3e282aad647cf9dc2c6212e8ab844c0c5bd8240b86e038304a9822ef396ac9a8",
+      "blockNumber": 68209087,
+      "verdict": "ALLOW",
+      "reasonCode": "PASS"
+    },
+    {
+      "name": "ANTc-5",
+      "transcripts": [
+        "rpc/ANTc-5-base.json",
+        "rpc/ANTc-5-drpc.json"
+      ],
+      "signatureValid": true,
+      "requestHashVerified": true,
+      "offlineReplay": true,
+      "networkReplay": false,
+      "receiptHash": "0x3e9477d24184996db1ed8a092973851974fdc41e314fb19b329761328d2d67e6",
+      "requestHash": "0xae210d640641df30a5499434fbb23a0fe43c5f0fc90eec641cb5269a4a55d266",
+      "blockNumber": 68209087,
+      "verdict": "BLOCK",
+      "reasonCode": "NOTIONAL_LIMIT"
+    },
+    {
+      "name": "dividend-before",
+      "transcripts": [
+        "rpc/dividend-before-base.json",
+        "rpc/dividend-before-drpc.json"
+      ],
+      "signatureValid": true,
+      "requestHashVerified": true,
+      "offlineReplay": true,
+      "networkReplay": false,
+      "receiptHash": "0x5eff51a057ebc1b19fd08410f2c2636fdf5fb422968a12eacd417489c4f650c3",
+      "requestHash": "0x1ffa775e5d1f7301a929f5068fe3077067829a355befd8f6f5289d399ad1aaa5",
+      "blockNumber": 52041959,
+      "verdict": "ALLOW",
+      "reasonCode": "PASS"
+    },
+    {
+      "name": "dividend-after-old",
+      "transcripts": [
+        "rpc/dividend-after-old-base.json",
+        "rpc/dividend-after-old-drpc.json"
+      ],
+      "signatureValid": true,
+      "requestHashVerified": true,
+      "offlineReplay": true,
+      "networkReplay": false,
+      "receiptHash": "0x28c0bfe36e42edf38e2a380c5403f6b181e548ce0b561e6485ba8dbcee3f36dc",
+      "requestHash": "0xce77bb8d88c84e5b9a30bd56487747730fc7cb7a043e068ff80c6979a69e40ed",
+      "blockNumber": 52041960,
+      "verdict": "BLOCK",
+      "reasonCode": "MULTIPLIER_CHANGED"
+    },
+    {
+      "name": "dividend-after-acknowledged",
+      "transcripts": [
+        "rpc/dividend-after-acknowledged-base.json",
+        "rpc/dividend-after-acknowledged-drpc.json"
+      ],
+      "signatureValid": true,
+      "requestHashVerified": true,
+      "offlineReplay": true,
+      "networkReplay": false,
+      "receiptHash": "0x11615eac2589ba608cfb3deead41aeadd97b85ef53d8053eb7142cd42dd22b4a",
+      "requestHash": "0x415aac702a45c7ca13731b071207aafe6eb41554ba07faf695d84a138718f83b",
+      "blockNumber": 52041960,
+      "verdict": "ALLOW",
+      "reasonCode": "PASS"
+    },
+    {
+      "name": "dividend-current",
+      "transcripts": [
+        "rpc/dividend-current-base.json",
+        "rpc/dividend-current-drpc.json"
+      ],
+      "signatureValid": true,
+      "requestHashVerified": true,
+      "offlineReplay": true,
+      "networkReplay": false,
+      "receiptHash": "0x2deaf2a82300c344cea1a0233857f56baa2f7295e2788e224084218752ec8061",
+      "requestHash": "0xfd6c4cb9409278be1b511179bce5a1ef4cc4d156d272525409a22c344f1e0a83",
+      "blockNumber": 68209087,
+      "verdict": "ALLOW",
+      "reasonCode": "PASS"
+    }
+  ]
+}

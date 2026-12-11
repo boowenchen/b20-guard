@@ -1,0 +1,30 @@
+{
+  "observedAt": "2026-12-09T17:08:31.504370+00:00",
+  "states": {
+    "desktop": {
+      "viewport": [
+        1440,
+        960
+      ],
+      "head": "68,228,722",
+      "utilization": "13.1%",
+      "inspection": "Live RPC",
+      "session": "Open",
+      "observedVerdict": "POLICY VERDICT\nIntent blocked\n\nNVDAc \u00b7 source unavailable \u00b7 RPC timestamp outside clock window",
+      "consoleErrors": []
+    },
+    "mobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "head": "68,228,735",
+      "utilization": "11.6%",
+      "inspection": "Live RPC",
+      "session": "Open",
+      "observedVerdict": "POLICY VERDICT\nIntent blocked\n\nNVDAc \u00b7 source unavailable \u00b7 RPC timestamp outside clock window",
+      "consoleErrors": []
+    }
+  },
+  "offlineSnapshot": true
+}

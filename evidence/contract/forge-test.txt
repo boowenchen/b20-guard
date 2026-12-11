@@ -1,0 +1,41 @@
+No files changed, compilation skipped
+
+Ran 9 tests for test/SignedDecision.t.sol:SignedDecisionTest
+[PASS] testAllowThenSignedRefusalBooksOnlyTheAllow() (gas: 450379)
+[PASS] testBoundBuilderCodeInActualCalldata() (gas: 319473)
+[PASS] testChainBoundAndRevokedOperator() (gas: 196690)
+[PASS] testExactCostBoundaryAndUnsignedEntry() (gas: 340001)
+[PASS] testReceiptCannotBeRebookedWithNewNonce() (gas: 287684)
+[PASS] testReceiptHashTamperingAndClientAuthorization() (gas: 160842)
+[PASS] testReceiptNotionalLimitAndSignedImpact() (gas: 788773)
+[PASS] testRuntimePriceChangeAndDeadline() (gas: 205943)
+[PASS] testStaleEvidenceAndEditedPolicy() (gas: 167187)
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 48.83ms (48.92ms CPU time)
+
+Ran 2 tests for test/SepoliaDemo.t.sol:SepoliaDemoTest
+[PASS] testSepoliaOnlyAndOperatorControl() (gas: 830988)
+[PASS] testSyntheticAgentSessionAndRefresh() (gas: 1232000)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 51.98ms (9.05ms CPU time)
+
+Ran 18 tests for test/B20AgentGuard.t.sol:B20AgentGuardTest
+[PASS] testAccessControlAndIdentityBinding() (gas: 209314)
+[PASS] testBatchSessionBoundariesAndAtomicReplacement() (gas: 621741)
+[PASS] testCrossTokenAllowanceAndPolicyUpdateCannotResetSpent() (gas: 1015159)
+[PASS] testFeedAgeInclusiveFutureAndPreOpenPrice() (gas: 295380)
+[PASS] testFuzzAllowanceAndStaleAge(uint96,uint16) (runs: 256, μ: 105921, ~: 105241)
+[PASS] testFuzzMultiplierJump(uint128) (runs: 256, μ: 80413, ~: 80379)
+[PASS] testFuzzNotionalRoundsUp(uint128) (runs: 256, μ: 83568, ~: 83568)
+[PASS] testInvalidConfiguration() (gas: 103346)
+[PASS] testMultiplierChangeBlocksUntilOwnerAcknowledgesExactValue() (gas: 345973)
+[PASS] testPolicyAndAttestationExpiryAndRevocation() (gas: 171678)
+[PASS] testPriceAndRoundFailClosed() (gas: 257664)
+[PASS] testQuoteOnBothSidesOfSpreadBoundary() (gas: 203384)
+[PASS] testRecordExactBoundaryEventAndViews() (gas: 239369)
+[PASS] testRegistryMismatchPauseAndBrokenSource() (gas: 238933)
+[PASS] testRejectedAndReplayedIntentAccounting() (gas: 268177)
+[PASS] testSessionOpenCloseAndPriorDay() (gas: 239167)
+[PASS] testTokenWhitelistZeroOrderAndPause() (gas: 263958)
+[PASS] testUtcDayRolloverKeepsNonce() (gas: 288881)
+Suite result: ok. 18 passed; 0 failed; 0 skipped; finished in 52.02ms (151.44ms CPU time)
+
+Ran 3 test suites in 57.85ms (152.84ms CPU time): 29 tests passed, 0 failed, 0 skipped (29 total tests)

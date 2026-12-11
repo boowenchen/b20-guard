@@ -1,0 +1,8 @@
+[
+  {"action":"proposal","screen":"Inspect the agent’s five-token proposal and signed quote","captions":["An equities agent proposes buying five Tesla tokens on Base.","The quote is {teslaCost} USDC. The {cap} USDC cap blocks it."]},
+  {"action":"resize","screen":"Resize to one tenth of a token under the same policy","captions":["The agent tries a tenth of a token instead.","At the same block, {revisedCost} USDC passes the same check."]},
+  {"action":"verify","screen":"Download the revised order’s receipt and verify its signature offline","captions":["The receipt binds the quote, block and policy.","Download it and verify the signature offline."]},
+  {"action":"dividend","screen":"Replay the NVDAc cash dividend and inspect the old baseline","captions":["Now replay a real NVIDIA dividend. The shares per token increased by five point three eight basis points.","Across two adjacent blocks, the same order and old baseline go from allow to block."]},
+  {"action":"acknowledge","screen":"Acknowledge the multiplier, then compare all four signed cases","captions":["Acknowledge the updated multiplier at that same block, and the order passes again.","The three historical checks hold the price fixed. Compare them with a separate market quote."]},
+  {"action":"analytics","screen":"Open usage analytics, switch windows and export the ledger","captions":["Analytics keeps sample receipts separate from external integrations.","Switch to the last seventy two hours, then export the rows to recalculate the count."]}
+]

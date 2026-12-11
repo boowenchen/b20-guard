@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132a3b">
+  <meta name="description" content="Inspect B20 assets on Base and rehearse agent order guardrails.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <title>sidecoo B20 Guard · Market control room</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="top wrap">
+    <a class="brand" href="./" aria-label="sidecoo B20 Guard home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>sidecoo <b>B20 Guard</b></a>
+    <nav aria-label="Console"><a href="./">Decision desk</a><a href="#registry">Asset registry</a><a href="#simulator">Intent lab</a></nav>
+    <span class="network"><i></i> Base Mainnet</span>
+  </div></header>
+  <main id="main" class="wrap">
+    <div class="intro"><div><p class="eyebrow">Tokenized equities</p><h1>Market control room</h1></div>
+      <div class="topclock"><span>New York</span><time id="clock">—</time></div>
+    </div>
+    <section class="metrics" aria-label="Market and network readings">
+      <div class="metric chain"><div class="metric-label"><span>Base chain head</span><button id="refresh" type="button" aria-label="Refresh Base readings" title="Refresh Base readings">↻</button></div><strong id="head">Reading…</strong><small id="head-note" aria-live="polite">Public RPC</small></div>
+      <div class="metric activity"><div class="metric-label">Block utilization</div><strong id="util">—</strong><div class="history" id="history" aria-hidden="true"></div><small id="util-note">24-block average</small></div>
+      <div class="metric"><div class="metric-label">US equity session</div><strong id="session">—</strong><small id="session-note">New York regular hours</small></div>
+      <div class="metric"><div class="metric-label">Asset coverage</div><strong id="coverage">—</strong><small id="coverage-note">Base token registry</small></div>
+    </section>
+    <div class="workspace">
+      <section id="registry" class="panel"><div class="section-head"><div><p class="eyebrow">Base · chain 8453</p><h2>Asset registry</h2></div><span id="asset-count" class="index-label"></span></div>
+        <div class="registry-table"><div class="table-head"><span>Token / underlying</span><span>Snapshot ×</span><span>Source</span></div><div id="assets" aria-label="Select an asset"></div></div>
+        <div id="asset-detail" class="asset-detail" aria-live="polite"></div>
+      </section>
+      <section id="simulator" class="panel lab"><div class="section-head"><div><p class="eyebrow">Agent policy</p><h2>Intent lab</h2></div><span class="mode">Simulation</span></div>
+        <form id="form">
+          <div class="form-row"><label>Asset<select id="symbol" required></select></label><label>Quantity <small>tokens</small><input required type="number" id="quantity" min="0.000001" step="0.000001" value="1"></label></div>
+          <div class="form-row"><label>Scenario<select id="scenario"><option value="observed">Observed conditions</option><option value="normal">Regular session</option><option value="split">Multiplier change</option><option value="stale">Stale oracle</option><option value="closed">Market closed</option><option value="spread">Wide spread</option></select></label><label><span id="price-label">Order quote</span> <small>USD / token</small><input type="number" id="reference" min="0.00000001" step="0.00000001" required></label></div>
+          <p class="model-source" id="model-source"></p>
+          <label class="consent"><input type="checkbox" id="attested">Model a non-US attestation</label>
+          <button type="submit" id="simulate" class="primary">Check intent <span aria-hidden="true">→</span></button>
+        </form>
+        <div id="verdict" class="verdict idle" role="status" aria-live="polite"><div class="verdict-label">Policy verdict</div><h3>Awaiting check</h3><p>Run the model to inspect this order.</p></div>
+        <details class="assumptions"><summary>Scenario parameters</summary><label>Snapshot multiplier <small>editable baseline</small><input id="base-multiplier" type="text" inputmode="decimal" maxlength="60"></label><dl id="assumptions"></dl></details>
+      </section>
+    </div>
+    <footer><span>sidecoo <b>B20 Guard</b></span><a href="./b20_registry.json">Registry JSON ↗</a></footer>
+  </main>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

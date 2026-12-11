@@ -1,0 +1,170 @@
+Compiling 8 files with Solc 0.8.28
+Solc 0.8.28 finished in 2.76s
+Compiler run successful!
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/B20AgentGuard.sol:234:52
+    │
+234 │             if (i > 0 && opens[i] < closes[i - 1]) revert InvalidConfiguration();
+    │                                                    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/B20AgentGuard.sol:241:79
+    │
+241 │         if (closesAt <= opensAt || closesAt - opensAt > 6 hours + 30 minutes) revert InvalidConfiguration();
+    │                                                                               ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[uninitialized-local]: local variable is read before being initialized
+    ╭▸ src/B20AgentGuard.sol:251:16
+    │
+251 │         while (lo < hi) {
+    │                ━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/uninitialized-local
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/B20AgentGuard.sol:253:17
+    │
+253 │             if (sessions[mid].open <= block.timestamp) lo = mid + 1;
+    │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[unused-return]: return value of an external call is not used
+    ╭▸ src/B20AgentGuard.sol:288:13
+    │
+288 │             INavFeed(assets[token].feed).latestRoundData();
+    │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/unused-return
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/B20AgentGuard.sol:289:73
+    │
+289 │         if (roundId == 0 || answeredInRound < roundId || answer <= 0 || uint256(answer) > type(uint128).max) {
+    │                                                                         ━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/B20AgentGuard.sol:292:22
+    │
+292 │         data.navE8 = uint128(uint256(answer));
+    │                      ━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint128' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/B20AgentGuard.sol:292:30
+    │
+292 │         data.navE8 = uint128(uint256(answer));
+    │                              ━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/B20AgentGuard.sol:319:13
+    │
+319 │         if (block.timestamp >= policy.nonUsAttestedUntil) return (Code.ATTESTATION_REQUIRED, 0, room);
+    │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/B20AgentGuard.sol:332:17
+    │
+332 │             if (block.timestamp < session.open || block.timestamp >= session.close) return (Code.MARKET_CLOSED, 0, room);
+    │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/B20AgentGuard.sol:332:51
+    │
+332 │             if (block.timestamp < session.open || block.timestamp >= session.close) return (Code.MARKET_CLOSED, 0, room);
+    │                                                   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/B20AgentGuard.sol:334:73
+    │
+334 │                 data.updatedAt == 0 || data.updatedAt < session.open || data.updatedAt > block.timestamp
+    │                                                                         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/B20AgentGuard.sol:335:24
+    │
+335 │                     || block.timestamp - data.updatedAt > asset.maxAge
+    │                        ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[divide-before-multiply]: division before multiplication may lose precision
+    ╭▸ src/B20AgentGuard.sol:359:26
+    │
+359 │         if (difference > (navGross / 10000) * spread + (navGross % 10000) * spread / 10000) {
+    │                          ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/divide-before-multiply
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/B20AgentGuard.sol:376:47
+    │
+376 │         if (nonce != nextNonce[msg.sender] || deadline < block.timestamp) {
+    │                                               ━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/B20AgentGuard.sol:392:46
+    │
+392 │         if (d.nonce != nextNonce[d.agent] || d.deadline < block.timestamp) revert InvalidNonceOrDeadline();
+    │                                              ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[environment-read-across-mutation]: `block.timestamp` may be reused across `vm.warp`
+    ╭▸ test/B20AgentGuard.t.sol:204:30
+    │
+204 │         stock.setFeed(100e8, block.timestamp - 300);
+    │                              ━━━━━━━━━━━━━━━
+205 │         require(status(1e18, 100e8) == Guard.Code.PASS);
+206 │         vm.warp(block.timestamp + 1);
+    │         ──────────────────────────── `vm.warp` changes this environment here
+    │
+    ├ help: capture it with `vm.getBlockTimestamp()` instead
+    ╰ help: https://getfoundry.sh/forge/linting/environment-read-across-mutation
+
+warning[environment-read-across-mutation]: `block.timestamp` may be reused across `vm.warp`
+    ╭▸ test/B20AgentGuard.t.sol:206:17
+    │
+206 │         vm.warp(block.timestamp + 1);
+    │         ────────━━━━━━━━━━━━━━━───── `vm.warp` changes this environment here
+    │
+    ├ help: capture it with `vm.getBlockTimestamp()` instead
+    ╰ help: https://getfoundry.sh/forge/linting/environment-read-across-mutation
+

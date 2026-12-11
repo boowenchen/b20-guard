@@ -1,0 +1,19 @@
+{
+  "name": "sidecoo-b20-guard-worker",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "node local-tools.mjs dev --local --ip 127.0.0.1 --port 41872",
+    "bundle": "node local-tools.mjs deploy --dry-run --outdir .wrangler/bundle",
+    "deploy": "wrangler deploy",
+    "test": "node --test tests/analytics.test.mjs",
+    "accept": "node tests/accept.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": { "wrangler": "4.172.1" }
+}

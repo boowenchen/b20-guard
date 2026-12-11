@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122c35"><meta name="description" content="Reproduce B20 agent decisions against identified Base blocks, quotes and policy inputs.">
+  <link rel="icon" href="data:,"><link rel="stylesheet" href="./desk.css">
+  <title>Decision desk · sidecoo B20 Guard</title>
+</head><body>
+<a class="skip" href="#main">Skip to desk</a>
+<header><div class="shell mast">
+  <a class="brand" href="./" aria-label="sidecoo B20 Guard home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>sidecoo</span><b>B20 Guard</b></a>
+  <nav aria-label="Main"><a href="./" aria-current="page">Decision desk</a><a href="#quotes">Quotes</a><a href="./analytics/">Analytics</a></nav>
+  <span class="network"><i></i>Base Mainnet</span>
+</div></header>
+<main class="shell" id="main">
+  <div class="page-title"><div><p class="label">Tokenized equities</p><h1>Decision desk</h1></div><div class="asof"><span>Pinned mainnet evidence</span><a id="stamp-block">Loading…</a><time id="stamp-time"></time></div></div>
+  <p id="error" class="error" hidden role="alert"></p>
+  <div class="workbench">
+    <section class="feature" aria-labelledby="proposal-title">
+      <p class="label">Equity Scout · Bankr-style agent demo</p>
+      <h2 id="proposal-title">Buy 5 TSLAc.</h2>
+      <p class="lede">“I’d like to add Tesla exposure. Quote five tokens against my <strong id="proposal-limit"></strong> order limit.”</p>
+      <div class="proposal-orders" aria-label="Inspect an agent decision">
+        <button type="button" id="proposed" class="proposal-order" disabled><span><small>Original proposal</small><b id="proposed-cost">Pricing order…</b></span><span><strong id="proposed-verdict"></strong><small id="proposed-reason"></small></span></button>
+        <button type="button" id="revised" class="proposal-order" disabled><span><small>Revised to 0.1 TSLAc</small><b id="revised-cost">Pricing order…</b></span><span><strong id="revised-verdict"></strong><small id="revised-reason"></small></span></button>
+      </div>
+      <div class="feature-actions"><a class="subtle-link" href="#dividend">Replay the NVDAc dividend ↓</a></div>
+    </section>
+    <section class="receipt-panel" id="receipt" aria-labelledby="receipt-heading">
+      <div class="panel-head"><p class="label">Evidence</p><span class="medium" id="receipt-origin"></span></div>
+      <h2 id="receipt-heading">Decision receipt</h2>
+      <div class="judgment"><strong id="receipt-verdict">—</strong><span id="receipt-reason">Loading signed evidence…</span></div>
+      <dl class="receipt-fields"><dt>Asset &amp; quantity</dt><dd id="receipt-order">—</dd><dt id="cost-label">Quoted input</dt><dd id="receipt-cost">—</dd><dt id="limit-label">Policy limit</dt><dd id="receipt-limit">—</dd><dt>Policy version</dt><dd id="receipt-policy">—</dd><dt>Base block</dt><dd><a id="receipt-block">—</a></dd><dt>Request hash</dt><dd><abbr id="receipt-hash">—</abbr></dd></dl>
+      <p id="receipt-signature" class="sig" role="status">Checking signature…</p>
+      <div class="receipt-actions"><a id="receipt-download" class="button" download="receipt.json">Download receipt</a><button id="copy-url" type="button" class="text-button">Copy URL</button></div>
+      <details class="verify"><summary>Verify independently</summary>
+        <p><a id="verify-kit" href="./data/replay-kit.zip" download="replay-kit.zip">Download verification kit</a> and extract it. Save this receipt and its <a id="key-link" download="public-key.json">public key</a> beside the verifier, then run</p>
+        <code>node verify-receipt.mjs receipt.json --key public-key.json</code>
+        <a id="receipt-json" target="_blank" rel="noopener">View signed JSON ↗</a>
+      </details>
+    </section>
+  </div>
+  <section class="feature dividend" id="dividend" aria-labelledby="replay-title">
+    <div><div class="feature-head"><p class="label">Historical corporate-action replay</p><span class="event-date">01 OCT 2026</span></div>
+      <h2 id="replay-title">NVDAc cash dividend</h2>
+      <p class="lede">One dividend changed the shares behind each token. Replay the same order with each policy baseline.</p>
+    </div><div>
+      <div class="chart" role="img" id="chart" aria-label="Cash dividend multiplier at the blocks before and after the event">
+        <div class="chart-label"><span>SHARES PER RAW TOKEN</span><strong id="delta">—</strong></div>
+        <div class="trace" aria-hidden="true"><div class="gridline middle"></div><div class="step low"><i></i></div><div class="step high"><i></i></div><div class="riser"></div><span id="old-value" class="chart-value old">—</span><span id="new-value" class="chart-value new">—</span></div>
+        <div class="chart-ticks"><span id="old-block">Before dividend</span><span id="new-block">Dividend applied</span></div>
+      </div>
+      <div class="feature-actions"><button id="run-replay" class="accent" disabled type="button" aria-expanded="false" aria-controls="replay-results"><span aria-hidden="true" class="play"></span>Replay dividend</button><a id="event-link" class="subtle-link" target="_blank" rel="noopener">Issuer transaction ↗</a></div>
+    </div>
+  </section>
+  <section id="replay-results" hidden aria-labelledby="results-heading" class="experiment">
+    <div class="section-line"><div><p class="label">NVDAc · policy comparison</p><h2 id="results-heading" tabindex="-1">Replay results</h2></div><a href="./data/replay.json" class="thin-link">Experiment JSON ↗</a></div>
+    <p class="section-note">The three historical checks hold order size, price, session and freshness fixed to isolate the multiplier. Select a case to inspect its signed inputs.</p>
+    <div id="case-list" class="case-list" aria-label="Replay cases"></div>
+    <div class="comparison-foot"><p class="comparison-note" id="current-note"></p><a id="notice-link" class="thin-link" target="_blank" rel="noopener">Coinbase dividend notice ↗</a></div>
+  </section>
+  <section class="quotes" id="quotes" aria-labelledby="quotes-heading">
+    <div class="section-line"><div><p class="label">Aerodrome Slipstream</p><h2 id="quotes-heading">Executable quotes</h2></div><a href="./data/benchmark.json" class="thin-link">Benchmark JSON ↗</a></div>
+    <div class="market-summary"><span id="benchmark-meta">Loading quotes…</span><span>USDC in <b>→</b> B20 out</span></div>
+    <div class="market-grid">
+      <div class="quote-board"><table><caption class="sr-only">Exact-output quote matrix at one Base block</caption><thead><tr><th scope="col">Asset</th><th scope="col">Tokens out</th><th scope="col">USDC in</th><th scope="col">Impact</th><th scope="col"><span class="sr-only">Open this receipt</span></th></tr></thead><tbody id="quote-rows"></tbody></table></div>
+      <div class="request-panel"><p class="label">Agent request</p><h3>Check an order</h3>
+        <form id="order-form">
+          <div class="pair"><label>Asset<select id="asset" name="symbol" required><option>NVDAc</option><option>TSLAc</option><option>AMDc</option><option>ANTc</option></select></label><label>Tokens out<input id="quantity" type="text" inputmode="decimal" value="0.1" pattern="[0-9]+(\.[0-9]{1,8})?" maxlength="32" required></label></div>
+          <label>Read at<select id="block-mode"><option value="pinned">Benchmark block</option><option value="latest" disabled>Latest Base block</option></select></label>
+          <button class="primary" id="check-order" type="submit" disabled>Check order <span aria-hidden="true">→</span></button>
+        </form><p id="order-status" class="support" role="status"></p>
+        <details id="route-detail"><summary>Route &amp; liquidity</summary><dl class="route-fields" id="route-fields"></dl></details>
+        <button type="button" id="copy-request" class="text-button" disabled>Copy MCP request</button>
+        <details id="connect-agent"><summary>Connect in Bankr Console</summary><p class="support">In Connections, add a custom HTTP MCP using the Worker's HTTPS endpoint. Run <code>b20_preflight</code> with your symbol and quantity. For on-chain recording, submit within about 8 minutes of the quote block. The Base blockhash window is 256 blocks.</p><code id="mcp-endpoint"></code></details>
+      </div>
+    </div>
+  </section>
+  <footer><span>sidecoo <b>B20 Guard</b></span><div><a href="./lab.html">Intent lab</a><a href="./b20_registry.json">Asset registry</a><a href="./analytics/">Usage analytics</a></div></footer>
+</main>
+<output id="notice" role="status" class="toast" hidden></output><script type="module" src="./desk.mjs"></script>
+</body></html>

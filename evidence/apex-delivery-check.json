@@ -1,0 +1,17 @@
+{
+  "foundryPassed": 29,
+  "nodeChecks": 6,
+  "workerChecks": 37,
+  "verifiedResearchReceipts": 12,
+  "offlineProviderReplays": 24,
+  "visualConfigurations": 4,
+  "consoleErrors": 0,
+  "videoSeconds": 62.533,
+  "verifiedInVideoAtSeconds": 26.74,
+  "workerArchive": "worker/sidecoo-b20-worker.zip",
+  "externalIntegrations": 0,
+  "mainnetBroadcasts": 8,
+  "mainnetContract": "0xf8e1c6f67F9F6778D34ff6cdA7896a51752a6389",
+  "liveOrigin": "https://b20.sidecoo.com",
+  "exitCode": 0
+}

@@ -1,0 +1,106 @@
+{
+  "observedAt": "2026-12-09T17:15:32.747642+00:00",
+  "states": {
+    "desktop": {
+      "viewport": {
+        "width": 1440,
+        "height": 960
+      },
+      "signedMatrixReceipts": [
+        "0x80c28b14e6ed6b72300d6027fba6dbdfcccd0bc26a2814ce8cad503f6ba10af9",
+        "0xd87d13c1d04b8e1b042f4f48456ed5a5d8728b19cf9e27e6092ac2361b7fa934",
+        "0x36211ee135eebe38541061db44432926101cd8040f83bb9528d21648bc2c89f6",
+        "0x00ac3da6a09c56b4583627cdc53dcb123d72d22a0ccf168b3a9e7b36dc88c3e1",
+        "0xf914412d10cbd5ab73e42551da9c79ab877240f067f000d509412975ad817e4f",
+        "0x41b6833997088086110f175c0ef4f94c94e0bbd0e5c88a0f93f1fd9561a3fb6a",
+        "0x3e282aad647cf9dc2c6212e8ab844c0c5bd8240b86e038304a9822ef396ac9a8",
+        "0xae210d640641df30a5499434fbb23a0fe43c5f0fc90eec641cb5269a4a55d266"
+      ],
+      "replay": {
+        "before": [
+          "ALLOW",
+          "PASS"
+        ],
+        "afterOld": [
+          "BLOCK",
+          "MULTIPLIER_CHANGED"
+        ],
+        "afterAcknowledged": [
+          "ALLOW",
+          "PASS"
+        ],
+        "current": [
+          "ALLOW",
+          "PASS"
+        ]
+      },
+      "downloadedReceipt": {
+        "requestHash": "0xce77bb8d88c84e5b9a30bd56487747730fc7cb7a043e068ff80c6979a69e40ed",
+        "sha256": "98b75552866c5d88c3d27b6f3fa180dc48284c16e43c0f6d815db92066ac94dc",
+        "offlineVerifierExit": 0
+      },
+      "agentProposal": {
+        "blockedHash": "0x00ac3da6a09c56b4583627cdc53dcb123d72d22a0ccf168b3a9e7b36dc88c3e1",
+        "revisedAllowHash": "0x36211ee135eebe38541061db44432926101cd8040f83bb9528d21648bc2c89f6",
+        "blockNumber": 68209087
+      },
+      "newLiveReceiptPath": null,
+      "ledgerExportRows": 12,
+      "externalDecisions": 0,
+      "consoleErrors": [],
+      "horizontalOverflow": false
+    },
+    "mobile": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "signedMatrixReceipts": [
+        "0x80c28b14e6ed6b72300d6027fba6dbdfcccd0bc26a2814ce8cad503f6ba10af9",
+        "0xd87d13c1d04b8e1b042f4f48456ed5a5d8728b19cf9e27e6092ac2361b7fa934",
+        "0x36211ee135eebe38541061db44432926101cd8040f83bb9528d21648bc2c89f6",
+        "0x00ac3da6a09c56b4583627cdc53dcb123d72d22a0ccf168b3a9e7b36dc88c3e1",
+        "0xf914412d10cbd5ab73e42551da9c79ab877240f067f000d509412975ad817e4f",
+        "0x41b6833997088086110f175c0ef4f94c94e0bbd0e5c88a0f93f1fd9561a3fb6a",
+        "0x3e282aad647cf9dc2c6212e8ab844c0c5bd8240b86e038304a9822ef396ac9a8",
+        "0xae210d640641df30a5499434fbb23a0fe43c5f0fc90eec641cb5269a4a55d266"
+      ],
+      "replay": {
+        "before": [
+          "ALLOW",
+          "PASS"
+        ],
+        "afterOld": [
+          "BLOCK",
+          "MULTIPLIER_CHANGED"
+        ],
+        "afterAcknowledged": [
+          "ALLOW",
+          "PASS"
+        ],
+        "current": [
+          "ALLOW",
+          "PASS"
+        ]
+      },
+      "downloadedReceipt": {
+        "requestHash": "0xce77bb8d88c84e5b9a30bd56487747730fc7cb7a043e068ff80c6979a69e40ed",
+        "sha256": "98b75552866c5d88c3d27b6f3fa180dc48284c16e43c0f6d815db92066ac94dc",
+        "offlineVerifierExit": 0
+      },
+      "agentProposal": {
+        "blockedHash": "0x00ac3da6a09c56b4583627cdc53dcb123d72d22a0ccf168b3a9e7b36dc88c3e1",
+        "revisedAllowHash": "0x36211ee135eebe38541061db44432926101cd8040f83bb9528d21648bc2c89f6",
+        "blockNumber": 68209087
+      },
+      "newLiveReceiptPath": null,
+      "ledgerExportRows": 12,
+      "externalDecisions": 0,
+      "consoleErrors": [],
+      "horizontalOverflow": false
+    }
+  },
+  "browser": "158.0.8127.108",
+  "runtime": "packaged static assets",
+  "exitCode": 0
+}

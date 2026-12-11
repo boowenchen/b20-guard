@@ -1,0 +1,73 @@
+{
+  "schema": "sidecoo.receipt.v2",
+  "mode": "historical_multiplier_replay",
+  "chainId": 8453,
+  "blockNumber": 52041959,
+  "blockHash": "0x89713798d88e049402b70ce8f461bad896266350d4fedb479efd1613cf64d096",
+  "asset": "0xb20000000000000000000078ee7ce2fe4908108c",
+  "symbol": "NVDAc",
+  "quantity": "1",
+  "quote": {
+    "chainId": 8453,
+    "blockNumber": 52041959,
+    "blockHash": "0x89713798d88e049402b70ce8f461bad896266350d4fedb479efd1613cf64d096",
+    "blockTimestamp": 1790873265,
+    "symbol": "NVDAc",
+    "asset": "0xb20000000000000000000078ee7ce2fe4908108c",
+    "quantity": "1",
+    "status": "CONTROLLED",
+    "amountInUsdc": "100",
+    "pool": null,
+    "priceImpactBps": null,
+    "liquidity": null,
+    "multiplierWad": "1000000000000000000",
+    "registryMultiplierWad": "1000000000000000000",
+    "oraclePaused": false
+  },
+  "policyVersion": "b20-dividend/1",
+  "policy": {
+    "baselineMultiplierWad": "1000000000000000000",
+    "scope": "MULTIPLIER_ONLY",
+    "controlledSession": "OPEN",
+    "controlledFeedAgeSeconds": 0,
+    "controlledReferenceUsd": "100",
+    "controlledQuoteUsd": "100"
+  },
+  "verdict": "ALLOW",
+  "reasonCode": "PASS",
+  "inputSources": {
+    "issuerNotice": "https://api.coinbase.com/v1/tokenized-stocks/corporate-actions/0d25ab63-6a9b-4f46-93fd-9d7f6fae92da",
+    "transactionHash": "0x7aef5d1292d0f78b1cdc05518301553fc7220e5a0022d98b822dc09ac925ddcd",
+    "token": "0xb20000000000000000000078ee7ce2fe4908108c",
+    "tokenMethod": "uiMultiplier()",
+    "oracleRegistry": "0x3f3e8cf41cdd3b1d118c16471ab0113dfddd5cad",
+    "oracleMethod": "getOracleParams(address)",
+    "rpcBlock": 52041959,
+    "controls": "Fixed experimental price and session. Only the onchain multiplier and acknowledged baseline vary."
+  },
+  "request": {
+    "schema": "sidecoo.request.v2",
+    "mode": "historical_multiplier_replay",
+    "chainId": 8453,
+    "blockNumber": 52041959,
+    "blockHash": "0x89713798d88e049402b70ce8f461bad896266350d4fedb479efd1613cf64d096",
+    "symbol": "NVDAc",
+    "asset": "0xb20000000000000000000078ee7ce2fe4908108c",
+    "quantity": "1",
+    "policyVersion": "b20-dividend/1",
+    "policy": {
+      "baselineMultiplierWad": "1000000000000000000",
+      "scope": "MULTIPLIER_ONLY",
+      "controlledSession": "OPEN",
+      "controlledFeedAgeSeconds": 0,
+      "controlledReferenceUsd": "100",
+      "controlledQuoteUsd": "100"
+    }
+  },
+  "requestHash": "0x1ffa775e5d1f7301a929f5068fe3077067829a355befd8f6f5289d399ad1aaa5",
+  "execution": "READ_ONLY",
+  "tradeExecuted": false,
+  "signatureAlgorithm": "Ed25519",
+  "publicKey": "yU3MwuEVtnDkDGjW1yqESJuKkvL0ULd_9siAmy7Y77Y",
+  "signature": "ygof1nIqzwvfpgjJk53a1sBjXefq6o7NwsTVHq1lnBb9Yu5nF9cmbu_-XFlxOcwUvegO0HPdRElb7cW55DsRAw"
+}

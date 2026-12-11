@@ -1,0 +1,10 @@
+{
+  "forge": "forge Version: 1.8.6\nCommit SHA: 6bad0a66de7c83f7b33695044138f0f5fa4c5990\nBuild Timestamp: 2026-10-21T17:38:09.096593000Z (1792604289)\nBuild Profile: dist",
+  "cast": "cast Version: 1.8.6\nCommit SHA: 6bad0a66de7c83f7b33695044138f0f5fa4c5990\nBuild Timestamp: 2026-10-21T17:38:09.096593000Z (1792604289)\nBuild Profile: dist",
+  "anvil": "anvil Version: 1.8.6\nCommit SHA: 6bad0a66de7c83f7b33695044138f0f5fa4c5990\nBuild Timestamp: 2026-10-21T17:38:09.096593000Z (1792604289)\nBuild Profile: dist",
+  "foundryBuildExit": 0,
+  "foundryTestExit": 0,
+  "passed": 29,
+  "failed": 0,
+  "skipped": 0
+}

@@ -1,0 +1,139 @@
+{
+  "observedAt": "2026-12-09T16:32:26.669Z",
+  "blockNumber": 68209087,
+  "blockHash": "0x5b534541eb2c5924e3b9624823cf6e5bdceedf718fc240885ccb7b38e8e5e569",
+  "identicalQuotes": 8,
+  "identicalHistoricalCases": 3,
+  "sameQuantityCurrentControl": true,
+  "matchedTransactionAndLogs": true,
+  "issuerIdentities": [
+    "NVDAc",
+    "TSLAc",
+    "AMDc",
+    "ANTc"
+  ],
+  "distinctReceipts": 12,
+  "comparisons": [
+    {
+      "case": "NVDAc-0.1",
+      "rawEthCalls": 9,
+      "match": true,
+      "rawOutputHash": "0xd5e4d7bf72cfa67ee7df5fba0109d3e8c60154e6af41e8529e451d53c2f8c2f2",
+      "files": [
+        "rpc/NVDAc-0.1-base.json",
+        "rpc/NVDAc-0.1-drpc.json"
+      ]
+    },
+    {
+      "case": "NVDAc-5",
+      "rawEthCalls": 9,
+      "match": true,
+      "rawOutputHash": "0xb9d8c9a4ea5dbff434da212f67be04708a234903e73bd0b25c2dd48efe232278",
+      "files": [
+        "rpc/NVDAc-5-base.json",
+        "rpc/NVDAc-5-drpc.json"
+      ]
+    },
+    {
+      "case": "TSLAc-0.1",
+      "rawEthCalls": 5,
+      "match": true,
+      "rawOutputHash": "0x01559525611a5e740d2cff655ee314c833106f157f0ff980daeaf0ab8b7b1ba4",
+      "files": [
+        "rpc/TSLAc-0.1-base.json",
+        "rpc/TSLAc-0.1-drpc.json"
+      ]
+    },
+    {
+      "case": "TSLAc-5",
+      "rawEthCalls": 5,
+      "match": true,
+      "rawOutputHash": "0x55ad64456b7de459449f5023a00f248b72db1f7e31de62a500b000490d10dff7",
+      "files": [
+        "rpc/TSLAc-5-base.json",
+        "rpc/TSLAc-5-drpc.json"
+      ]
+    },
+    {
+      "case": "AMDc-0.1",
+      "rawEthCalls": 6,
+      "match": true,
+      "rawOutputHash": "0x298b9969aa9016e495f4ce28e11f0b28ddd233d5b3126eb2849072ec8c77606d",
+      "files": [
+        "rpc/AMDc-0.1-base.json",
+        "rpc/AMDc-0.1-drpc.json"
+      ]
+    },
+    {
+      "case": "AMDc-5",
+      "rawEthCalls": 6,
+      "match": true,
+      "rawOutputHash": "0x86b90331a89eea9a149e8d37ed2e0921304a298f30626d12296ceb4d992dbb01",
+      "files": [
+        "rpc/AMDc-5-base.json",
+        "rpc/AMDc-5-drpc.json"
+      ]
+    },
+    {
+      "case": "ANTc-0.1",
+      "rawEthCalls": 4,
+      "match": true,
+      "rawOutputHash": "0x229a2ff467535aa1dfddd2789789da8b9f1720400545a21beec410e98bd2d5a1",
+      "files": [
+        "rpc/ANTc-0.1-base.json",
+        "rpc/ANTc-0.1-drpc.json"
+      ]
+    },
+    {
+      "case": "ANTc-5",
+      "rawEthCalls": 4,
+      "match": true,
+      "rawOutputHash": "0xad08e0ef47b3201175d64619d001fa1b14c0b3b83fa920e9ecdbb156b6e91e38",
+      "files": [
+        "rpc/ANTc-5-base.json",
+        "rpc/ANTc-5-drpc.json"
+      ]
+    },
+    {
+      "case": "dividend-before",
+      "rawEthCalls": 2,
+      "match": true,
+      "rawOutputHash": "0xad320983870f7cc820bb61b6d9505c8a7a3a0ccd1b7f403e5e41fedfc63e70c8",
+      "files": [
+        "rpc/dividend-before-base.json",
+        "rpc/dividend-before-drpc.json"
+      ]
+    },
+    {
+      "case": "dividend-after-old",
+      "rawEthCalls": 2,
+      "match": true,
+      "rawOutputHash": "0xff3826dd1bc029ec060d559967a410177a4bc953c708733270d8c9b410fb9569",
+      "files": [
+        "rpc/dividend-after-old-base.json",
+        "rpc/dividend-after-old-drpc.json"
+      ]
+    },
+    {
+      "case": "dividend-after-acknowledged",
+      "rawEthCalls": 2,
+      "match": true,
+      "rawOutputHash": "0xff3826dd1bc029ec060d559967a410177a4bc953c708733270d8c9b410fb9569",
+      "files": [
+        "rpc/dividend-after-acknowledged-base.json",
+        "rpc/dividend-after-acknowledged-drpc.json"
+      ]
+    },
+    {
+      "case": "dividend-current",
+      "rawEthCalls": 9,
+      "match": true,
+      "rawOutputHash": "0xcf2fc0ff0a5da90ccaedda18dd77ce14ef81d33d6bc2cf29fbb11f30f8468386",
+      "files": [
+        "rpc/dividend-current-base.json",
+        "rpc/dividend-current-drpc.json"
+      ]
+    }
+  ],
+  "sourceCalls": 63
+}

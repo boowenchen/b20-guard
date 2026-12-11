@@ -1,0 +1,10 @@
+NVDAc-0.1 QUOTED 13.326703 USDC PASS two RPCs identical
+NVDAc-5 QUOTED 666.348787 USDC NOTIONAL_LIMIT two RPCs identical
+TSLAc-0.1 QUOTED 35.824975 USDC PASS two RPCs identical
+TSLAc-5 QUOTED 1791.587226 USDC NOTIONAL_LIMIT two RPCs identical
+AMDc-0.1 QUOTED 43.615658 USDC PASS two RPCs identical
+AMDc-5 QUOTED 2181.329483 USDC NOTIONAL_LIMIT two RPCs identical
+ANTc-0.1 QUOTED 11.974226 USDC PASS two RPCs identical
+ANTc-5 QUOTED 598.751368 USDC NOTIONAL_LIMIT two RPCs identical
+Historical event: 5.37939576369481 bp. ALLOW / BLOCK / ALLOW.
+Eight benchmark quotes, three historical checks and one same-size current preflight independently matched. Exit 0.

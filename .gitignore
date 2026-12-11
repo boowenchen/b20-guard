@@ -1,0 +1,8 @@
+node_modules/
+.local/
+.wrangler/
+.env
+.env.*
+__pycache__/
+contracts/out/
+contracts/cache/

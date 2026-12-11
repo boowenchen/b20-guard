@@ -1,0 +1,189 @@
+{
+  "observedAt": "2026-12-09T17:08:50.383010+00:00",
+  "source": "Playwright recording of packaged mainnet evidence",
+  "voice": "en-US-AndrewNeural",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "sourceViewport": [
+    1920,
+    1104
+  ],
+  "consoleErrors": [],
+  "verificationKitSha256": "488b5eb9e940c0a2ad2cd86b838be0714f6637f55965349be002b137385b44ac",
+  "offlineVerifierExit": 0,
+  "requestHash": "0x36211ee135eebe38541061db44432926101cd8040f83bb9528d21648bc2c89f6",
+  "exportedCsv": "b20-ledger.csv",
+  "receiptVerifiedAtSeconds": 26.74,
+  "sourceVideoReceiptVerifiedAtSeconds": 27.12,
+  "recordedCuts": [
+    {
+      "cue": 2,
+      "sourceStart": 5.4,
+      "sourceEnd": 13.6,
+      "start": 4.7240362811791385,
+      "end": 12.976009070294783
+    },
+    {
+      "cue": 3,
+      "sourceStart": 13.6,
+      "sourceEnd": 16.68,
+      "start": 12.976009070294783,
+      "end": 16.164036281179136
+    },
+    {
+      "cue": 4,
+      "sourceStart": 16.68,
+      "sourceEnd": 22.12,
+      "start": 16.164036281179136,
+      "end": 21.68004535147392
+    },
+    {
+      "cue": 5,
+      "sourceStart": 22.12,
+      "sourceEnd": 25.76,
+      "start": 21.68004535147392,
+      "end": 25.324081632653062
+    },
+    {
+      "cue": 6,
+      "sourceStart": 25.76,
+      "sourceEnd": 29.04,
+      "start": 25.324081632653062,
+      "end": 28.728117913832204
+    },
+    {
+      "cue": 7,
+      "sourceStart": 29.04,
+      "sourceEnd": 36.24,
+      "start": 28.728117913832204,
+      "end": 35.948117913832206
+    },
+    {
+      "cue": 8,
+      "sourceStart": 36.24,
+      "sourceEnd": 41.92,
+      "start": 35.948117913832206,
+      "end": 41.72811791383221
+    },
+    {
+      "cue": 9,
+      "sourceStart": 41.92,
+      "sourceEnd": 47.08,
+      "start": 41.72811791383221,
+      "end": 46.95614512471656
+    },
+    {
+      "cue": 10,
+      "sourceStart": 47.08,
+      "sourceEnd": 52.6,
+      "start": 46.95614512471656,
+      "end": 52.54417233560092
+    },
+    {
+      "cue": 11,
+      "sourceStart": 52.6,
+      "sourceEnd": 56.84,
+      "start": 52.54417233560092,
+      "end": 56.88417233560092
+    },
+    {
+      "cue": 12,
+      "sourceStart": 56.84,
+      "sourceEnd": 62.84,
+      "start": 56.88417233560092,
+      "end": 62.53219954648528
+    }
+  ],
+  "durationSeconds": 62.533,
+  "alignment": "Lossless opening shot; subsequent recorded actions synchronized to English speech using source frame timecodes at 25 fps",
+  "decodedExit": 0,
+  "sha256": "4e2acfd2a7d18d514f06a34b5202d4fc7c96301ce1d960dea3d33f39ef639e6f",
+  "sceneCaptions": [
+    {
+      "scene": 0,
+      "caption": "An equities agent proposes buying five Tesla tokens on Base.",
+      "clip": "clip-0-0.wav",
+      "start": 0.1,
+      "end": 4.444036281179138
+    },
+    {
+      "scene": 0,
+      "caption": "The quote is 1,791.59 USDC. The 500 USDC cap blocks it.",
+      "clip": "clip-0-1.wav",
+      "start": 4.824036281179138,
+      "end": 12.696009070294783
+    },
+    {
+      "scene": 1,
+      "caption": "The agent tries a tenth of a token instead.",
+      "clip": "clip-1-0.wav",
+      "start": 13.076009070294782,
+      "end": 15.884036281179137
+    },
+    {
+      "scene": 1,
+      "caption": "At the same block, 35.82 USDC passes the same check.",
+      "clip": "clip-1-1.wav",
+      "start": 16.264036281179138,
+      "end": 21.40004535147392
+    },
+    {
+      "scene": 2,
+      "caption": "The receipt binds the quote, block and policy.",
+      "clip": "clip-2-0.wav",
+      "start": 21.780045351473923,
+      "end": 25.04408163265306
+    },
+    {
+      "scene": 2,
+      "caption": "Download it and verify the signature offline.",
+      "clip": "clip-2-1.wav",
+      "start": 25.424081632653063,
+      "end": 28.448117913832203
+    },
+    {
+      "scene": 3,
+      "caption": "Now replay a real NVIDIA dividend. The shares per token increased by five point three eight basis points.",
+      "clip": "clip-3-0.wav",
+      "start": 28.828117913832205,
+      "end": 35.668117913832205
+    },
+    {
+      "scene": 3,
+      "caption": "Across two adjacent blocks, the same order and old baseline go from allow to block.",
+      "clip": "clip-3-1.wav",
+      "start": 36.04811791383221,
+      "end": 41.448117913832206
+    },
+    {
+      "scene": 4,
+      "caption": "Acknowledge the updated multiplier at that same block, and the order passes again.",
+      "clip": "clip-4-0.wav",
+      "start": 41.82811791383221,
+      "end": 46.67614512471656
+    },
+    {
+      "scene": 4,
+      "caption": "The three historical checks hold the price fixed. Compare them with a separate market quote.",
+      "clip": "clip-4-1.wav",
+      "start": 47.056145124716565,
+      "end": 52.26417233560092
+    },
+    {
+      "scene": 5,
+      "caption": "Analytics keeps sample receipts separate from external integrations.",
+      "clip": "clip-5-0.wav",
+      "start": 52.64417233560092,
+      "end": 56.60417233560092
+    },
+    {
+      "scene": 5,
+      "caption": "Switch to the last seventy two hours, then export the rows to recalculate the count.",
+      "clip": "clip-5-1.wav",
+      "start": 56.984172335600924,
+      "end": 61.83219954648528
+    }
+  ]
+}

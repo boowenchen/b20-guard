@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#122c35"><meta name="description" content="Recalculate integration, return usage and verdict metrics from the B20 Guard receipt ledger."><link rel="icon" href="data:,"><link rel="stylesheet" href="../desk.css"><title>Usage analytics · sidecoo B20 Guard</title></head>
+<body><a class="skip" href="#main">Skip to analytics</a>
+<header><div class="shell mast"><a class="brand" href="../" aria-label="sidecoo B20 Guard home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>sidecoo</span><b>B20 Guard</b></a><nav aria-label="Main"><a href="../">Decision desk</a><a href="../#quotes">Quotes</a><a href="./" aria-current="page">Analytics</a></nav><span class="network"><i></i>Base Mainnet</span></div></header>
+<main class="shell" id="main">
+  <div class="page-title"><div><p class="label">Decision ledger</p><h1>Usage analytics</h1></div><div class="asof"><span id="source">Loading ledger…</span><time id="asof"></time></div></div>
+  <p id="error" class="error" role="alert" hidden></p>
+  <div class="toolbar"><div class="periods" aria-label="Reporting window"><button id="season" type="button" aria-pressed="true">Season</button><button id="last72h" type="button" aria-pressed="false">Last 72 hours</button></div><div class="downloads"><a id="export-json" class="button" download="b20-ledger.json">Download JSON</a><a id="export-csv" class="button" download="b20-ledger.csv">CSV</a></div></div>
+  <div class="analytics-date"><span id="window-range"></span><span id="coverage-range"></span></div>
+  <section class="metrics" aria-label="External usage"><div class="metric lead-metric"><span>Independent integrations</span><strong id="integrations">—</strong><small>Verified external teams</small></div><div class="metric"><span>External decisions</span><strong id="decisions">—</strong><small>Eligible, deduplicated receipts</small></div><div class="metric"><span>Returning integrations</span><strong id="returns">—</strong><small>Two or more UTC dates</small></div><div class="metric"><span>Allow rate</span><strong id="rate">—</strong><small id="split">Allow / block</small></div></section>
+  <div class="analytics-lower">
+    <section class="surface"><p class="label">Qualified activity</p><h2>Usage detail</h2><dl class="data-list" id="usage-detail"></dl></section>
+    <section class="surface"><p class="label">Provenance</p><h2>Excluded requests</h2><dl class="data-list" id="excluded"></dl></section>
+  </div>
+  <div class="analytics-lower" aria-label="Integration directory">
+    <section class="surface"><h2>Reviewed integrations</h2><dl class="data-list" id="directory-reviewed"></dl></section>
+    <section class="surface"><h2>Pending integrations</h2><dl class="data-list" id="directory-pending"></dl></section>
+  </div>
+  <section class="ledger" id="ledger"><div class="section-line"><div><p class="label">Exported rows</p><h2>Decision records</h2></div><span id="row-count" class="medium"></span></div>
+    <div class="ledger-scroll"><table><caption class="sr-only">Selected period receipt records</caption><thead><tr><th>UTC</th><th>Source</th><th>Asset</th><th>Quantity</th><th>Verdict</th><th>Eligible</th></tr></thead><tbody id="ledger-rows"></tbody></table></div><p id="empty-ledger" class="section-note" hidden></p>
+  </section>
+  <details class="method" id="method"><summary>Recalculate these metrics</summary><dl id="formulas" class="formulas"></dl></details>
+  <footer><span>sidecoo <b>B20 Guard</b></span><div><a href="../">Decision desk</a><a href="../#quotes">Quote matrix</a></div></footer>
+</main><script type="module" src="../analytics.mjs"></script></body></html>

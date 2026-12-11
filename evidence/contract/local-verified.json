@@ -1,0 +1,29 @@
+{
+  "mode": "local_fixture",
+  "mainnetTransactions": 0,
+  "exitCode": 0,
+  "decisions": [
+    {
+      "transactionHash": "0x5a3c9a8dce7c61eaa9169e7dafa31935a3eb4fd8caac65f19cd15d396170bf16",
+      "blockHash": "0x97ed03b052e529e893ce7e9225df03f0fa0771504fd3af41831c37f5cfefc06d",
+      "verdict": "ALLOW",
+      "reason": "PASS",
+      "requestHash": "0x4b65b5d601201c65aa255329a9ac28de8ed801c6d104dba1768a0a20c030f93a",
+      "receiptHash": "0x7f8dea3cfb6d6e527c1d7c772c7b1b8f0d6de2bb3b97710f48423c8c8b98651a",
+      "gasUsed": 154545,
+      "bookedUsdE8": "10000000000",
+      "builderCode": "bc_local_w2"
+    },
+    {
+      "transactionHash": "0x054b8f3a4baa00dbd696b1f586a57d30848fc8d4facb85882d7958ff0fcfa4b6",
+      "blockHash": "0x4860d631e848b416923c62917abc8ef230162a487c0ac8e2df4ed79e7ae76ffe",
+      "verdict": "BLOCK",
+      "reason": "MULTIPLIER_CHANGED",
+      "requestHash": "0x530ca53d85e4d7bbfeeb34621dd7e175a42795d96af76b96cf8370ced28c577d",
+      "receiptHash": "0x5b170a44f5c256ede9be33dcacd122fbe40728b976c1ab9548600d00c54c4831",
+      "gasUsed": 109023,
+      "bookedUsdE8": "0",
+      "builderCode": "bc_local_w2"
+    }
+  ]
+}

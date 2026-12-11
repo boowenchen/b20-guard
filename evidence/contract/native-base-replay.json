@@ -1,0 +1,9 @@
+{
+  "sourceHash": "0x5b534541eb2c5924e3b9624823cf6e5bdceedf718fc240885ccb7b38e8e5e569",
+  "callsSucceeded": 11,
+  "signedCallDataIdentical": true,
+  "matchedDecisionEvents": 2,
+  "matchedDecisionGas": true,
+  "broadcast": false,
+  "exitCode": 0
+}

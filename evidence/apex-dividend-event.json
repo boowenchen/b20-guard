@@ -1,0 +1,19 @@
+{
+  "providers": [
+    "base",
+    "drpc"
+  ],
+  "issuerEvent": "UIMultiplierUpdated(uint256,uint256,uint256)",
+  "annotation": "EndAnnouncement links the token event to the Coinbase notice UUID.",
+  "asset": "0xb20000000000000000000078ee7ce2fe4908108c",
+  "transactionHash": "0x7aef5d1292d0f78b1cdc05518301553fc7220e5a0022d98b822dc09ac925ddcd",
+  "blockHash": "0xdce995a7e11570bb691581c93f09459119e56504454f5cf3f66d0f97b3517a85",
+  "uiMultiplierLog": "0x43",
+  "topic": "0x2205df4534432b2f60654a3fdb48737ffdaf3e9edb1a498bd985bc026b15b055",
+  "oldWad": "1000000000000000000",
+  "newWad": "1000537939576369481",
+  "effectiveAt": "2026-10-01T16:47:47.000Z",
+  "endAnnouncementLog": "0x44",
+  "issuerNoticeId": "0d25ab63-6a9b-4f46-93fd-9d7f6fae92da",
+  "exitCode": 0
+}

@@ -1,0 +1,20 @@
+
+> sidecoo-b20-guard@2.0.0 test
+> node --test tests/*.test.mjs
+
+✔ raw input reproduces all selected route outputs including the amount to buy and the policy threshold (22.2323ms)
+✔ unavailable routes retain node revert details, and transport failures do not produce a liquidity verdict (4.0687ms)
+✔ foreign chain or changed block hash stops a quote; malformed quantities and policies are rejected (2.2503ms)
+✔ independent trust pin, signature and request hash all bind the document (82.0947ms)
+✔ reason precedence, strict multiplier and full UTC daily budget (10.718ms)
+✔ regular session respects DST, early closes, calendar expiry and holiday (0.802ms)
+✔ SDK client discovers seven tools, reads registry and rejects malformed inputs (3681.8898ms)
+✔ HTTP and JSON-RPC limits switch providers immediately and keep the working provider for subsequent pinned reads (134.6536ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5382.5905

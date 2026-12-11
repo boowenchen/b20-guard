@@ -1,0 +1,58 @@
+{
+  "method": "eth_getBlockByNumber",
+  "chainId": 8453,
+  "headSampleUtc": "2026-12-09T17:12:52+00:00",
+  "latestAtSample": 68229986,
+  "finalizedAtSample": 68224412,
+  "finalizedLagBlocks": 5574,
+  "windowBlocks": 256,
+  "sampleSecondsFor256Blocks": 51,
+  "providers": [
+    {
+      "url": "https://mainnet.base.org",
+      "headers": [
+        {
+          "number": "0x4111b62",
+          "timestamp": "0x6b198c14",
+          "hash": "0x6c1ada4743831d12cb10a10670a9de73aee1b3dd776addc703c354f286a18fc4",
+          "parentHash": "0x85dd833616cfcdca55999ac2b30816eba63b2c79429e04a872f0aefca9fbbd35"
+        },
+        {
+          "number": "0x4111a62",
+          "timestamp": "0x6b198be1",
+          "hash": "0x07a45c8ebd2a13b0bcec71c6ddfc46c75b6ee0ad4f0cb255481a1633f007aa74",
+          "parentHash": "0x97af8602b433336a1ff60c3003d0711895c666cca38af4d9123aaed6b9d9615e"
+        },
+        {
+          "number": "0x411059c",
+          "timestamp": "0x6b1987ba",
+          "hash": "0xc64bedc2a09a8708030a7fe8f426952b67022e857ab63453a655d2c4a36f3f18",
+          "parentHash": "0x6c612afa91f00fd0582f9d4909e24973ebde6b1760cd5a8402a26fd1b7598d84"
+        }
+      ]
+    },
+    {
+      "url": "https://base.drpc.org",
+      "headers": [
+        {
+          "number": "0x4111b62",
+          "timestamp": "0x6b198c14",
+          "hash": "0x6c1ada4743831d12cb10a10670a9de73aee1b3dd776addc703c354f286a18fc4",
+          "parentHash": "0x85dd833616cfcdca55999ac2b30816eba63b2c79429e04a872f0aefca9fbbd35"
+        },
+        {
+          "number": "0x4111a62",
+          "timestamp": "0x6b198be1",
+          "hash": "0x07a45c8ebd2a13b0bcec71c6ddfc46c75b6ee0ad4f0cb255481a1633f007aa74",
+          "parentHash": "0x97af8602b433336a1ff60c3003d0711895c666cca38af4d9123aaed6b9d9615e"
+        },
+        {
+          "number": "0x411059c",
+          "timestamp": "0x6b1987ba",
+          "hash": "0xc64bedc2a09a8708030a7fe8f426952b67022e857ab63453a655d2c4a36f3f18",
+          "parentHash": "0x6c612afa91f00fd0582f9d4909e24973ebde6b1760cd5a8402a26fd1b7598d84"
+        }
+      ]
+    }
+  ]
+}

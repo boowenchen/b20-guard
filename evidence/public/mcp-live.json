@@ -1,0 +1,426 @@
+{
+  "observedAtUtc": "2026-12-11T14:10:21.780Z",
+  "transport": "SDK StreamableHTTPClientTransport -> public Cloudflare Worker HTTPS",
+  "origin": "https://b20.sidecoo.com",
+  "mcpEndpoint": "https://b20.sidecoo.com/mcp",
+  "httpChecks": [
+    {
+      "url": "https://b20.sidecoo.com/",
+      "status": 200,
+      "runtime": "worker",
+      "contentType": "text/html",
+      "bytes": 8691
+    },
+    {
+      "url": "https://b20.sidecoo.com/analytics",
+      "status": 200,
+      "runtime": "worker",
+      "contentType": "text/html",
+      "bytes": 3773
+    },
+    {
+      "url": "https://b20.sidecoo.com/api/key",
+      "status": 200,
+      "runtime": "worker",
+      "contentType": "application/json",
+      "bytes": 438
+    },
+    {
+      "url": "https://b20.sidecoo.com/api/analytics",
+      "status": 200,
+      "runtime": "worker",
+      "contentType": "application/json",
+      "bytes": 3286
+    },
+    {
+      "url": "https://b20.sidecoo.com/api/quote?symbol=NVDAc&quantity=0.1",
+      "status": 200,
+      "runtime": "worker",
+      "contentType": "application/json",
+      "bytes": 5130
+    }
+  ],
+  "signatureAuthority": {
+    "algorithm": "Ed25519",
+    "publicKey": "kIhH75IZKnS412NCJ2c9GwbGRp-sYO-p_JKai7bqZBk",
+    "editionPublicKey": "yU3MwuEVtnDkDGjW1yqESJuKkvL0ULd_9siAmy7Y77Y",
+    "verifier": "verify-receipt.mjs (reference implementation)",
+    "blockhashWindowBlocks": 256,
+    "submissionWindow": "256 blocks span about 8 minutes at 2 seconds per block, or 51 seconds at the sampled cadence. Check head height before submission. A finalized research receipt can already be expired."
+  },
+  "toolsList": {
+    "tools": [
+      {
+        "name": "b20_quote",
+        "description": "Find a Base USDC quote for an exact quantity of a B20 stock at one block.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "symbol": {
+              "type": "string",
+              "enum": [
+                "NVDAc",
+                "TSLAc",
+                "AMDc",
+                "ANTc"
+              ]
+            },
+            "quantity": {
+              "type": "string",
+              "maxLength": 48,
+              "pattern": "^\\d+(?:\\.\\d+)?$",
+              "description": "Exact B20 output in whole token units, up to 8 decimal places"
+            },
+            "blockNumber": {
+              "description": "Base block to replay. Omit for a current preflight.",
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991
+            },
+            "policy": {
+              "type": "object",
+              "properties": {
+                "baselineMultiplierWad": {
+                  "type": "string",
+                  "maxLength": 78,
+                  "pattern": "^[1-9]\\d*$"
+                },
+                "maxImpactBps": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 10000
+                },
+                "maxNavDeviationBps": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 10000
+                },
+                "maxNotionalUsdc": {
+                  "type": "string",
+                  "maxLength": 48,
+                  "pattern": "^\\d+(?:\\.\\d+)?$"
+                },
+                "maxFeedAgeSeconds": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 86400
+                },
+                "requireRegularSession": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "symbol",
+            "quantity"
+          ],
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "additionalProperties": false
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "openWorldHint": true
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      },
+      {
+        "name": "b20_preflight",
+        "description": "Evaluate the order and return a signed ALLOW or BLOCK receipt and its public verification URL.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "symbol": {
+              "type": "string",
+              "enum": [
+                "NVDAc",
+                "TSLAc",
+                "AMDc",
+                "ANTc"
+              ]
+            },
+            "quantity": {
+              "type": "string",
+              "maxLength": 48,
+              "pattern": "^\\d+(?:\\.\\d+)?$",
+              "description": "Exact B20 output in whole token units, up to 8 decimal places"
+            },
+            "blockNumber": {
+              "description": "Base block to replay. Omit for a current preflight.",
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991
+            },
+            "policy": {
+              "type": "object",
+              "properties": {
+                "baselineMultiplierWad": {
+                  "type": "string",
+                  "maxLength": 78,
+                  "pattern": "^[1-9]\\d*$"
+                },
+                "maxImpactBps": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 10000
+                },
+                "maxNavDeviationBps": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 10000
+                },
+                "maxNotionalUsdc": {
+                  "type": "string",
+                  "maxLength": 48,
+                  "pattern": "^\\d+(?:\\.\\d+)?$"
+                },
+                "maxFeedAgeSeconds": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 86400
+                },
+                "requireRegularSession": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "symbol",
+            "quantity"
+          ],
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "additionalProperties": false
+        },
+        "annotations": {
+          "readOnlyHint": false,
+          "destructiveHint": false,
+          "openWorldHint": true
+        },
+        "execution": {
+          "taskSupport": "forbidden"
+        }
+      }
+    ]
+  },
+  "livePreflight": {
+    "arguments": {
+      "symbol": "NVDAc",
+      "quantity": "0.1"
+    },
+    "result": {
+      "receipt": {
+        "schema": "sidecoo.receipt.v2",
+        "mode": "base_preflight",
+        "chainId": 8453,
+        "blockNumber": 69034762,
+        "blockHash": "0x6ee3ad2f7131c91b997c2b9ec04b790a84486c1152627d4343367f5cc702ca37",
+        "asset": "0xb20000000000000000000078ee7ce2fe4908108c",
+        "symbol": "NVDAc",
+        "quantity": "0.1",
+        "quote": {
+          "chainId": 8453,
+          "blockNumber": 69034762,
+          "blockHash": "0x6ee3ad2f7131c91b997c2b9ec04b790a84486c1152627d4343367f5cc702ca37",
+          "blockTimestamp": 1796997328,
+          "symbol": "NVDAc",
+          "asset": "0xb20000000000000000000078ee7ce2fe4908108c",
+          "quantity": "0.1",
+          "amountOutRaw": "10000000",
+          "assetDecimals": 8,
+          "side": "BUY_EXACT_B20_OUT",
+          "settlementAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "settlementDecimals": 6,
+          "multiplierWad": "1000537939576369481",
+          "registryMultiplierWad": "1000537939576369481",
+          "oraclePaused": false,
+          "feed": "0x04689a41629776563e6822f76f2e57d148d28513",
+          "navUsd": "126.19284762",
+          "navRaw": "12619284762",
+          "roundId": "36893488147419105716",
+          "navUpdatedAt": 1796991292,
+          "poolCount": 6,
+          "activePools": 2,
+          "routes": [
+            {
+              "pool": "0x14251c616cc0dbba04436c3fbed901779efecb8f",
+              "factory": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+              "quoter": "0x1ddfec5058180c207f55bb77d95acdd0d8227868",
+              "quoterKind": "Metaquoter",
+              "tickSpacing": 1,
+              "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+              "liquidity": "0",
+              "sqrtPriceX96Before": "63428137276833742866249503436",
+              "status": "REVERT",
+              "revertData": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000010556e6578706563746564206572726f7200000000000000000000000000000000",
+              "revertReason": "Unexpected error"
+            },
+            {
+              "pool": "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
+              "factory": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+              "quoter": "0x1ddfec5058180c207f55bb77d95acdd0d8227868",
+              "quoterKind": "Metaquoter",
+              "tickSpacing": 10,
+              "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+              "liquidity": "65902074870991",
+              "sqrtPriceX96Before": "70573107469063474377647073663",
+              "status": "QUOTED",
+              "amountInRaw": "12605948",
+              "sqrtPriceX96After": "70573095446959061222172922474",
+              "initializedTicksCrossed": 1,
+              "rawReturn": "0x0000000000000000000000000000000000000000000000000000000000c059fc0000000000000000000000000000000000000000e408b2422188cf0db410126a0000000000000000000000000000000000000000000000000000000000000001"
+            },
+            {
+              "pool": "0xcf7a059fc3609fbec819132d6abfbc6d142777fb",
+              "factory": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+              "quoter": "0x1ddfec5058180c207f55bb77d95acdd0d8227868",
+              "quoterKind": "Metaquoter",
+              "tickSpacing": 50,
+              "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+              "liquidity": "0",
+              "sqrtPriceX96Before": "65048037476340258535423363734",
+              "status": "REVERT",
+              "revertData": "0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000025a4c000000000000000000000000000000000000000000000000000000000000",
+              "revertReason": "ZL"
+            },
+            {
+              "pool": "0x6ad159bb312153ec89ab0d7b13775a2766f0eab7",
+              "factory": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+              "quoter": "0x514c8b5f54112481e28028f1166bd78501089259",
+              "quoterKind": "QuoterV2",
+              "tickSpacing": 1,
+              "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+              "liquidity": "0",
+              "sqrtPriceX96Before": "51663586042534296593655434927",
+              "status": "REVERT",
+              "revertData": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000010556e6578706563746564206572726f7200000000000000000000000000000000",
+              "revertReason": "Unexpected error"
+            },
+            {
+              "pool": "0x204b5342c46a7e1be3988e60acb2b7aaca2e40ab",
+              "factory": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+              "quoter": "0x514c8b5f54112481e28028f1166bd78501089259",
+              "quoterKind": "QuoterV2",
+              "tickSpacing": 200,
+              "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+              "liquidity": "0",
+              "sqrtPriceX96Before": "51768721144536738293355114545",
+              "status": "REVERT",
+              "revertData": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000010556e6578706563746564206572726f7200000000000000000000000000000000",
+              "revertReason": "Unexpected error"
+            },
+            {
+              "pool": "0x853f5f1b92b16714fe6cda67caad0856b83c7ab9",
+              "factory": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+              "quoter": "0x514c8b5f54112481e28028f1166bd78501089259",
+              "quoterKind": "QuoterV2",
+              "tickSpacing": 10,
+              "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+              "liquidity": "767890379",
+              "sqrtPriceX96Before": "70578778930304717318760430073",
+              "status": "QUOTED",
+              "amountInRaw": "12785768",
+              "sqrtPriceX96After": "69736131029554558373390975680",
+              "initializedTicksCrossed": 2,
+              "rawReturn": "0x0000000000000000000000000000000000000000000000000000000000c318680000000000000000000000000000000000000000e1546026261a8a1b4f6402c00000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000003ee83"
+            }
+          ],
+          "status": "QUOTED",
+          "pool": "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
+          "liquidity": "65902074870991",
+          "quoter": "0x1ddfec5058180c207f55bb77d95acdd0d8227868",
+          "amountInRaw": "12605948",
+          "amountInUsdc": "12.605948",
+          "priceImpactBps": "2.183669",
+          "midPriceMoveBps": "0.003407",
+          "executionUsdPerToken": "126.05948",
+          "navDeviationBps": "-10.568556"
+        },
+        "policyVersion": "b20-preflight/2",
+        "policy": {
+          "baselineMultiplierWad": "1000537939576369481",
+          "maxImpactBps": 100,
+          "maxNavDeviationBps": 200,
+          "maxNotionalUsdc": "500",
+          "maxFeedAgeSeconds": 3600,
+          "requireRegularSession": true
+        },
+        "verdict": "BLOCK",
+        "reasonCode": "MARKET_CLOSED",
+        "inputSources": {
+          "issuer": "https://api.coinbase.com/v1/tokenized-stocks",
+          "oracleRegistry": "0x3f3e8cf41cdd3b1d118c16471ab0113dfddd5cad",
+          "tokenMultiplier": "uiMultiplier()",
+          "feed": "0x04689a41629776563e6822f76f2e57d148d28513",
+          "settlement": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "quoteMethod": "exact output, direct USDC pools on both enumerated Slipstream factories",
+          "rpcMethods": [
+            "eth_chainId",
+            "eth_getBlockByNumber",
+            "eth_call"
+          ],
+          "rpcBlock": 69034762,
+          "factories": [
+            "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+            "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef"
+          ],
+          "selectedPool": "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
+          "selectedQuoter": "0x1ddfec5058180c207f55bb77d95acdd0d8227868",
+          "session": "NYSE core 2026",
+          "usdConversion": "1 USDC treated as 1 USD"
+        },
+        "request": {
+          "schema": "sidecoo.request.v2",
+          "mode": "base_preflight",
+          "chainId": 8453,
+          "blockNumber": 69034762,
+          "blockHash": "0x6ee3ad2f7131c91b997c2b9ec04b790a84486c1152627d4343367f5cc702ca37",
+          "symbol": "NVDAc",
+          "asset": "0xb20000000000000000000078ee7ce2fe4908108c",
+          "quantity": "0.1",
+          "policyVersion": "b20-preflight/2",
+          "policy": {
+            "baselineMultiplierWad": "1000537939576369481",
+            "maxImpactBps": 100,
+            "maxNavDeviationBps": 200,
+            "maxNotionalUsdc": "500",
+            "maxFeedAgeSeconds": 3600,
+            "requireRegularSession": true
+          }
+        },
+        "requestHash": "0x3c9a08a23bc4691f7d3bac7d6d54d64e2f53cbbe68765753ef261854c4e010ec",
+        "execution": "READ_ONLY",
+        "tradeExecuted": false,
+        "signatureAlgorithm": "Ed25519",
+        "publicKey": "kIhH75IZKnS412NCJ2c9GwbGRp-sYO-p_JKai7bqZBk",
+        "signature": "7DA-09l-3DummjdZ6tHWjn-gLyLcphIjyj3P-IWlCeijR9Go94CCIe4QipMb4HenpPK5WxDuITZnkF3NAjqWBQ"
+      },
+      "receiptUrl": "https://b20.sidecoo.com/api/receipt/0x64380a03d7acc835e0de27d026774ffaff1c1a4990ac074611be630acb69ee40",
+      "classification": "unattributed"
+    },
+    "receiptFetchStatus": 200,
+    "receiptMatchesResponse": true,
+    "offlineVerification": {
+      "signatureValid": true,
+      "requestHashVerified": true,
+      "offlineReplay": false,
+      "networkReplay": false,
+      "receiptHash": "0x64380a03d7acc835e0de27d026774ffaff1c1a4990ac074611be630acb69ee40",
+      "requestHash": "0x3c9a08a23bc4691f7d3bac7d6d54d64e2f53cbbe68765753ef261854c4e010ec",
+      "blockNumber": 69034762,
+      "verdict": "BLOCK",
+      "reasonCode": "MARKET_CLOSED"
+    }
+  }
+}

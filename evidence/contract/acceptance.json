@@ -1,0 +1,75 @@
+{
+  "checks": [
+    {
+      "command": [
+        "python",
+        "contracts/script/decision_proof.py",
+        "build"
+      ],
+      "exitCode": 0,
+      "seconds": 3.642,
+      "output": "Build succeeded. 29 Foundry tests passed.\r\n"
+    },
+    {
+      "command": [
+        "node",
+        "mcp-server/estimate-fee.mjs",
+        "68215748"
+      ],
+      "exitCode": 0,
+      "seconds": 1.651,
+      "output": "{\n  \"chainId\": 8453,\n  \"block\": 68215748,\n  \"blockHash\": \"0xdc0f4d8f80409926a4bafdf286e3b7a0c631d15b2ce53d63086b34844a86ace4\",\n  \"asOf\": \"2026-12-09T16:25:25.000Z\",\n  \"constructorOwner\": \"0xD0c3d94deef47749712b7a1409435b4cba57beef\",\n  \"registry\": \"0x3f3E8cf41cdd3b1D118c16471aB0113DfDDd5CaD\",\n  \"createDataSha256\": \"a7e3a2394770eebfaacd51d9be3b538fb0761f8e08f7a44d9b6bf681732f7a43\",\n  \"initBytes\": 13686,\n  \"unsignedType2Bytes\": 13712,\n  \"creationGasEstimate\": \"2968300\",\n  \"executionGas\": \"2943769\",\n  \"measurement\": \"eth_simulateV1 deployment gasUsed\",\n  \"priorityFeeSource\": \"p50 reward in pinned block\",\n  \"baseFeeWei\": \"5004313\",\n  \"priorityFeeWei\": \"1200000\",\n  \"gasPriceWei\": \"6204313\",\n  \"maxFeePerGasWei\": \"11208626\",\n  \"gasLimit\": \"2968300\",\n  \"nonce\": 0,\n  \"executionWei\": \"18264064275697\",\n  \"l1FeeWei\": \"13306451864037\",\n  \"l1Method\": \"getL1Fee(unsigned type-2 RLP)\",\n  \"operatorFeeWei\": \"0\",\n  \"gasOracle\": \"0x420000000000000000000000000000000000000F\",\n  \"ethUsd\": \"1520.30146965\",\n  \"ethUsdFeed\": \"0x71041dddad3595F9CEd3DcCFBe3D1F4b0a16Bb70\",\n  \"ethUsdUpdatedAt\": 1796833396,\n  \"estimatedTotalWei\": \"31570516139734\",\n  \"estimatedTotalEth\": \"0.000031570516139734\",\n  \"estimatedTotalUsd\": \"0.0479967\",\n  \"operation\": \"Guard deployment only; inputs and fee market pinned; actual inclusion price and gas can vary.\",\n  \"broadcast\": false\n}\n\n"
+    },
+    {
+      "command": [
+        "python",
+        "contracts/script/decision_proof.py",
+        "deployment"
+      ],
+      "exitCode": 0,
+      "seconds": 6.327,
+      "output": "Forge deployment rehearsal and matching mainnet initcode verified.\r\n"
+    },
+    {
+      "command": [
+        "python",
+        "contracts/script/decision_proof.py",
+        "local"
+      ],
+      "exitCode": 0,
+      "seconds": 3.072,
+      "output": "[\r\n  {\r\n    \"transactionHash\": \"0x5a3c9a8dce7c61eaa9169e7dafa31935a3eb4fd8caac65f19cd15d396170bf16\",\r\n    \"blockHash\": \"0x97ed03b052e529e893ce7e9225df03f0fa0771504fd3af41831c37f5cfefc06d\",\r\n    \"verdict\": \"ALLOW\",\r\n    \"reason\": \"PASS\",\r\n    \"requestHash\": \"0x4b65b5d601201c65aa255329a9ac28de8ed801c6d104dba1768a0a20c030f93a\",\r\n    \"receiptHash\": \"0x7f8dea3cfb6d6e527c1d7c772c7b1b8f0d6de2bb3b97710f48423c8c8b98651a\",\r\n    \"gasUsed\": 154545,\r\n    \"bookedUsdE8\": \"10000000000\",\r\n    \"builderCode\": \"bc_local_w2\"\r\n  },\r\n  {\r\n    \"transactionHash\": \"0x054b8f3a4baa00dbd696b1f586a57d30848fc8d4facb85882d7958ff0fcfa4b6\",\r\n    \"blockHash\": \"0x4860d631e848b416923c62917abc8ef230162a487c0ac8e2df4ed79e7ae76ffe\",\r\n    \"verdict\": \"BLOCK\",\r\n    \"reason\": \"MULTIPLIER_CHANGED\",\r\n    \"requestHash\": \"0x530ca53d85e4d7bbfeeb34621dd7e175a42795d96af76b96cf8370ced28c577d\",\r\n    \"receiptHash\": \"0x5b170a44f5c256ede9be33dcacd122fbe40728b976c1ab9548600d00c54c4831\",\r\n    \"gasUsed\": 109023,\r\n    \"bookedUsdE8\": \"0\",\r\n    \"builderCode\": \"bc_local_w2\"\r\n  }\r\n]\r\n"
+    },
+    {
+      "command": [
+        "python",
+        "contracts/script/decision_proof.py",
+        "fork"
+      ],
+      "exitCode": 0,
+      "seconds": 16.026,
+      "output": "[\r\n  {\r\n    \"transactionHash\": \"0x9b43b23e37eac21cbc2d3993819faacb5e7d786e42c6f0163bb0351a70f88fb1\",\r\n    \"blockHash\": \"0x7a50f2ef067f6dfc02a925ca561697ef7495c4a1d8b4d2b6ce1b98b367bf66ef\",\r\n    \"verdict\": \"ALLOW\",\r\n    \"reason\": \"PASS\",\r\n    \"requestHash\": \"0x80c28b14e6ed6b72300d6027fba6dbdfcccd0bc26a2814ce8cad503f6ba10af9\",\r\n    \"receiptHash\": \"0x6616a598dd15c5b0f94f8a997fd3c325375b485c26f1d9fef305f390c38a04b8\",\r\n    \"gasUsed\": 171054,\r\n    \"bookedUsdE8\": \"1334317397\",\r\n    \"builderCode\": \"bc_local_w2\"\r\n  },\r\n  {\r\n    \"transactionHash\": \"0xa57cbdb5ef45d41470fb9857a65d95dfe6ed60ae103429daff554c3fc1627bf5\",\r\n    \"blockHash\": \"0xa9d2f07951c49178af30e71a0a9719b4dd194c9a991e1927e6f3964e5c6a5c0e\",\r\n    \"verdict\": \"BLOCK\",\r\n    \"reason\": \"NOTIONAL_LIMIT\",\r\n    \"requestHash\": \"0xd87d13c1d04b8e1b042f4f48456ed5a5d8728b19cf9e27e6092ac2361b7fa934\",\r\n    \"receiptHash\": \"0x60fbb2009d7f27a6301ac374600d072135ec69c94b914e167a2f7c18ec6c111c\",\r\n    \"gasUsed\": 132948,\r\n    \"bookedUsdE8\": \"0\",\r\n    \"builderCode\": \"bc_local_w2\"\r\n  }\r\n]\r\n"
+    },
+    {
+      "command": [
+        "python",
+        "contracts/script/decision_proof.py",
+        "verify"
+      ],
+      "exitCode": 0,
+      "seconds": 1.566,
+      "output": "{\"transactionHash\": \"0x5a3c9a8dce7c61eaa9169e7dafa31935a3eb4fd8caac65f19cd15d396170bf16\", \"blockHash\": \"0x97ed03b052e529e893ce7e9225df03f0fa0771504fd3af41831c37f5cfefc06d\", \"verdict\": \"ALLOW\", \"reason\": \"PASS\", \"requestHash\": \"0x4b65b5d601201c65aa255329a9ac28de8ed801c6d104dba1768a0a20c030f93a\", \"receiptHash\": \"0x7f8dea3cfb6d6e527c1d7c772c7b1b8f0d6de2bb3b97710f48423c8c8b98651a\", \"gasUsed\": 154545, \"bookedUsdE8\": \"10000000000\", \"builderCode\": \"bc_local_w2\"}\r\n{\"transactionHash\": \"0x054b8f3a4baa00dbd696b1f586a57d30848fc8d4facb85882d7958ff0fcfa4b6\", \"blockHash\": \"0x4860d631e848b416923c62917abc8ef230162a487c0ac8e2df4ed79e7ae76ffe\", \"verdict\": \"BLOCK\", \"reason\": \"MULTIPLIER_CHANGED\", \"requestHash\": \"0x530ca53d85e4d7bbfeeb34621dd7e175a42795d96af76b96cf8370ced28c577d\", \"receiptHash\": \"0x5b170a44f5c256ede9be33dcacd122fbe40728b976c1ab9548600d00c54c4831\", \"gasUsed\": 109023, \"bookedUsdE8\": \"0\", \"builderCode\": \"bc_local_w2\"}\r\n{\"transactionHash\": \"0x9b43b23e37eac21cbc2d3993819faacb5e7d786e42c6f0163bb0351a70f88fb1\", \"blockHash\": \"0x7a50f2ef067f6dfc02a925ca561697ef7495c4a1d8b4d2b6ce1b98b367bf66ef\", \"verdict\": \"ALLOW\", \"reason\": \"PASS\", \"requestHash\": \"0x80c28b14e6ed6b72300d6027fba6dbdfcccd0bc26a2814ce8cad503f6ba10af9\", \"receiptHash\": \"0x6616a598dd15c5b0f94f8a997fd3c325375b485c26f1d9fef305f390c38a04b8\", \"gasUsed\": 171054, \"bookedUsdE8\": \"1334317397\", \"builderCode\": \"bc_local_w2\"}\r\n{\"transactionHash\": \"0xa57cbdb5ef45d41470fb9857a65d95dfe6ed60ae103429daff554c3fc1627bf5\", \"blockHash\": \"0xa9d2f07951c49178af30e71a0a9719b4dd194c9a991e1927e6f3964e5c6a5c0e\", \"verdict\": \"BLOCK\", \"reason\": \"NOTIONAL_LIMIT\", \"requestHash\": \"0xd87d13c1d04b8e1b042f4f48456ed5a5d8728b19cf9e27e6092ac2361b7fa934\", \"receiptHash\": \"0x60fbb2009d7f27a6301ac374600d072135ec69c94b914e167a2f7c18ec6c111c\", \"gasUsed\": 132948, \"bookedUsdE8\": \"0\", \"builderCode\": \"bc_local_w2\"}\r\n"
+    },
+    {
+      "command": [
+        "python",
+        "contracts/script/decision_proof.py",
+        "replay-native"
+      ],
+      "exitCode": 0,
+      "seconds": 0.661,
+      "output": "Archived signed calldata reproduced both events on the native Base EVM.\r\n"
+    }
+  ],
+  "complete": true
+}

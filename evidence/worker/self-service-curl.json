@@ -1,0 +1,12 @@
+{
+  "test": "Unmodified README curl excerpt against disposable local workerd",
+  "observedAt": "2026-12-09T17:09:38.298108+00:00",
+  "shell": "Git Bash",
+  "exitCode": 0,
+  "classification": "pending",
+  "savedReceiptMatched": true,
+  "keyEndpointMatched": true,
+  "eligibleDecisions": 0,
+  "pendingCount": 1,
+  "realExternalTeams": 0
+}
